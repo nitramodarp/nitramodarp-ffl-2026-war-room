@@ -1264,19 +1264,13 @@
       "last_mistake": null
     },
     "Broke Dak Mountain": {
-      "consecutive_weeks": 1,
+      "consecutive_weeks": 0,
       "last_week_counted": 12,
-      "last_mistake": {
-        "benched_player": "Sam Darnold",
-        "benched_points": 27.15,
-        "started_instead": "Josh Allen",
-        "started_points": 6.35,
-        "margin": 20.8
-      }
+      "last_mistake": null
     },
     "Waffle House": {
       "consecutive_weeks": 0,
-      "last_week_counted": 11,
+      "last_week_counted": 12,
       "last_mistake": null
     },
     "Silverbacks": {
@@ -1290,7 +1284,7 @@
       "last_mistake": null
     },
     "Meredith\u2019s Fan Club": {
-      "consecutive_weeks": 2,
+      "consecutive_weeks": 1,
       "last_week_counted": 12,
       "last_mistake": {
         "benched_player": "C.J. Stroud",
@@ -1306,26 +1300,14 @@
       "last_mistake": null
     },
     "mikelanta": {
-      "consecutive_weeks": 1,
+      "consecutive_weeks": 0,
       "last_week_counted": 12,
-      "last_mistake": {
-        "benched_player": "Pittsburgh Steelers",
-        "benched_points": 33.0,
-        "started_instead": "New York Jets",
-        "started_points": 16.0,
-        "margin": 17.0
-      }
+      "last_mistake": null
     },
     "Pukachu Chews You": {
-      "consecutive_weeks": 1,
+      "consecutive_weeks": 0,
       "last_week_counted": 12,
-      "last_mistake": {
-        "benched_player": "Tyler Allgeier",
-        "benched_points": 17.1,
-        "started_instead": "Ladd McConkey",
-        "started_points": 4.8,
-        "margin": 12.3
-      }
+      "last_mistake": null
     },
     "demon44": {
       "consecutive_weeks": 0,
@@ -1333,26 +1315,14 @@
       "last_mistake": null
     },
     "Screaming Eagles": {
-      "consecutive_weeks": 1,
+      "consecutive_weeks": 0,
       "last_week_counted": 12,
-      "last_mistake": {
-        "benched_player": "Cam Ward",
-        "benched_points": 30.95,
-        "started_instead": "Matthew Stafford",
-        "started_points": 6.0,
-        "margin": 24.95
-      }
+      "last_mistake": null
     },
     "Chuba Bucky Doo": {
-      "consecutive_weeks": 1,
-      "last_week_counted": 8,
-      "last_mistake": {
-        "benched_player": "Chris Rodriguez",
-        "benched_points": 13.3,
-        "started_instead": "Chris Godwin",
-        "started_points": 0,
-        "margin": 13.3
-      }
+      "consecutive_weeks": 0,
+      "last_week_counted": 12,
+      "last_mistake": null
     },
     "Non Regulators": {
       "consecutive_weeks": 0,

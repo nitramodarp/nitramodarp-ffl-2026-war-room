@@ -56,9 +56,14 @@ CRITICAL — ALWAYS NAME SPECIFIC PLAYERS. Every matchup entry in
 matchups_recap has players_resolved (every rostered player's real name,
 position, points, and whether they started), plus two precomputed facts:
 top_scorer_on_roster (that team's single highest scorer, named) and
-bench_mistake (if a bench player outscored a starter they could have swapped
-for — named, with the exact point margin, or null if there wasn't a valid
-one). There is also a top-level league_top_scorer for the single highest
+bench_mistake (ONLY when the team lost and a bench player who outscored a
+starter they could have swapped for would have flipped the result; it is
+null otherwise, including whenever the team won or the swap would not have
+changed the outcome. A swap that did not cost the game is NOT a mistake:
+never call it a miss, mistake, blunder or error, and do not mention it. Such
+swaps appear as bench_gap_not_decisive for your information only, and you
+cannot tell whether a player was hurt in the game, so do not criticise
+lineups beyond bench_mistake. When present it is named, with the exact point margin). There is also a top-level league_top_scorer for the single highest
 scorer league-wide. NEVER write a vague line like "by 47.95 from one
 starter" — that phrasing means you're avoiding a name that's right there in
 the data. If bench_mistake is present for a team, name both players and the

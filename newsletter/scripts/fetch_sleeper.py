@@ -421,6 +421,17 @@ def enrich_matchup_players(matchups, players_db, roster_positions, rosters_by_id
         else:
             mismatches += 1
 
+        # DECISIVE-ONLY RULE: a bench swap only counts as a "mistake" if the team
+        # LOST and the point gap exceeds the losing margin, i.e. correcting it
+        # would have flipped the result. Anything else is kept separately and
+        # is never called a mistake.
+        not_decisive = None
+        if bench_mistake:
+            deficit = abs(m.get("margin") or 0)
+            if not (m.get("result") == "L" and bench_mistake["margin"] > deficit):
+                not_decisive, bench_mistake = bench_mistake, None
+        m["bench_gap_not_decisive"] = not_decisive
+
         m["players_resolved"] = resolved
         m["top_scorer_on_roster"] = top_scorer
         m["bench_mistake"] = bench_mistake  # null if no valid swap found
