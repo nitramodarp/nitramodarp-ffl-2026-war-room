@@ -269,7 +269,7 @@ Return ONLY valid JSON (no markdown fences, no preamble) matching this shape:
     so, in those words. For any other team, you may say it has not clinched,
     but never say a team is guaranteed, locked in, safe or eliminated, and
     never call the top five seeds 'set' or 'guaranteed'.",
-  "look_ahead": "1-2 paragraphs previewing next week's matchups",
+  "look_ahead": "2-3 paragraphs previewing next week's matchups. LEAD with the most important ones: use playoff_picture.key_matchups (already ranked by how much each game swings playoff and bye odds), in that order, covering at least the top three. For each, say plainly what is at stake for each team and quote the percentages from its summary unchanged, always as rough simulation estimates (use 'roughly' or 'about', never 'will' or 'guaranteed'), and note when the two teams are division rivals. Then cover the remaining games briefly with records only. Never compute your own odds.",
   "story_state_updates": {
     "running_jokes": ["any new or continued bits to track"],
     "streaks": {"<real team name only — NEVER a username or person's name>": "description of current streak"},

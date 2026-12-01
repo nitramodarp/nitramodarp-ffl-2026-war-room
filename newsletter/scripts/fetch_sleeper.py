@@ -793,6 +793,13 @@ def main():
                     by_id.setdefault(m["matchup_id"], []).append(m["roster_id"])
             remaining.append([tuple(v) for v in by_id.values() if len(v) == 2])
         clinch = compute_clinch(standings, remaining)
+        from clinch import compute_matchup_stakes
+        playoff_picture["key_matchups"] = compute_matchup_stakes(
+            standings, remaining, games_played=week_to_recap) or []
+        playoff_picture["key_matchups_basis"] = (
+            "Rough Monte Carlo estimates (20,000 simulations): each team scores around its season "
+            "average each remaining week, results and the points-based seed follow from those scores. "
+            "Ranked by how much the game swings playoff and bye odds. Real tiebreakers may differ.")
         playoff_picture["clinch_notes"] = (clinch or {}).get("notes", [])
         playoff_picture["clinch_basis"] = (
             f"Computed by exhaustive enumeration of the {clinch['games_remaining']} remaining "
