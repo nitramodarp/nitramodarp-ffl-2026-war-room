@@ -301,6 +301,141 @@
       }
     ],
     "sixth_seed_race_summary": "Dak to the Future holds the sixth seed with 1517.99 season points; mikelanta trails by 87.29 points; Pukachu Chews You trails by 90.64 points; Long Live King Henry  trails by 92.64 points.",
+    "key_matchups": [
+      {
+        "teams": [
+          "Broke Dak Mountain",
+          "Pukachu Chews You"
+        ],
+        "same_division": true,
+        "leverage": 108.0,
+        "detail": [
+          {
+            "team": "Broke Dak Mountain",
+            "record": "7-5",
+            "playoff_pct_now": 71,
+            "playoff_pct_if_win": 100,
+            "playoff_pct_if_loss": 51,
+            "bye_pct_now": 1,
+            "bye_pct_if_win": 2,
+            "bye_pct_if_loss": 0,
+            "swing": 51
+          },
+          {
+            "team": "Pukachu Chews You",
+            "record": "6-6",
+            "playoff_pct_now": 63,
+            "playoff_pct_if_win": 87,
+            "playoff_pct_if_loss": 30,
+            "bye_pct_now": 0,
+            "bye_pct_if_win": 0,
+            "bye_pct_if_loss": 0,
+            "swing": 57
+          }
+        ],
+        "summary": "Division rivals. Broke Dak Mountain (7-5) makes the playoffs in roughly 100% of simulations with a win and roughly 51% with a loss; Pukachu Chews You (6-6) makes the playoffs in roughly 87% of simulations with a win and roughly 30% with a loss."
+      },
+      {
+        "teams": [
+          "Meredith\u2019s Fan Club",
+          "Dak to the Future"
+        ],
+        "same_division": true,
+        "leverage": 94.0,
+        "detail": [
+          {
+            "team": "Meredith\u2019s Fan Club",
+            "record": "7-5",
+            "playoff_pct_now": 39,
+            "playoff_pct_if_win": 97,
+            "playoff_pct_if_loss": 10,
+            "bye_pct_now": 0,
+            "bye_pct_if_win": 0,
+            "bye_pct_if_loss": 0,
+            "swing": 87
+          },
+          {
+            "team": "Dak to the Future",
+            "record": "6-6",
+            "playoff_pct_now": 97,
+            "playoff_pct_if_win": 99,
+            "playoff_pct_if_loss": 92,
+            "bye_pct_now": 0,
+            "bye_pct_if_win": 0,
+            "bye_pct_if_loss": 0,
+            "swing": 7
+          }
+        ],
+        "summary": "Division rivals. Meredith\u2019s Fan Club (7-5) makes the playoffs in roughly 97% of simulations with a win and roughly 10% with a loss; Dak to the Future (6-6) makes the playoffs in roughly 99% of simulations with a win and roughly 92% with a loss."
+      },
+      {
+        "teams": [
+          "Joe Mama Angie Daddy",
+          "Screaming Eagles"
+        ],
+        "same_division": true,
+        "leverage": 50.0,
+        "detail": [
+          {
+            "team": "Joe Mama Angie Daddy",
+            "record": "11-1",
+            "playoff_pct_now": 100,
+            "playoff_pct_if_win": 100,
+            "playoff_pct_if_loss": 100,
+            "bye_pct_now": 100,
+            "bye_pct_if_win": 100,
+            "bye_pct_if_loss": 100,
+            "swing": 0
+          },
+          {
+            "team": "Screaming Eagles",
+            "record": "7-5",
+            "playoff_pct_now": 55,
+            "playoff_pct_if_win": 99,
+            "playoff_pct_if_loss": 49,
+            "bye_pct_now": 0,
+            "bye_pct_if_win": 0,
+            "bye_pct_if_loss": 0,
+            "swing": 50
+          }
+        ],
+        "summary": "Division rivals. Joe Mama Angie Daddy (11-1) makes the playoffs in roughly 100% of simulations with a win and roughly 100% with a loss; Screaming Eagles (7-5) makes the playoffs in roughly 99% of simulations with a win and roughly 49% with a loss."
+      },
+      {
+        "teams": [
+          "Non Regulators",
+          "Long Live King Henry"
+        ],
+        "same_division": true,
+        "leverage": 25.0,
+        "detail": [
+          {
+            "team": "Non Regulators",
+            "record": "8-4",
+            "playoff_pct_now": 100,
+            "playoff_pct_if_win": 100,
+            "playoff_pct_if_loss": 100,
+            "bye_pct_now": 99,
+            "bye_pct_if_win": 100,
+            "bye_pct_if_loss": 97,
+            "swing": 3
+          },
+          {
+            "team": "Long Live King Henry",
+            "record": "5-7",
+            "playoff_pct_now": 32,
+            "playoff_pct_if_win": 48,
+            "playoff_pct_if_loss": 26,
+            "bye_pct_now": 0,
+            "bye_pct_if_win": 0,
+            "bye_pct_if_loss": 0,
+            "swing": 22
+          }
+        ],
+        "summary": "Division rivals. Non Regulators (8-4) makes the playoffs in roughly 100% of simulations with a win and roughly 100% with a loss, and gets a first-round bye in roughly 100% with a win versus 97% with a loss; Long Live King Henry (5-7) makes the playoffs in roughly 48% of simulations with a win and roughly 26% with a loss."
+      }
+    ],
+    "key_matchups_basis": "Rough Monte Carlo estimates (20,000 simulations): each team scores around its season average each remaining week, results and the points-based seed follow from those scores. Ranked by how much the game swings playoff and bye odds. Real tiebreakers may differ.",
     "clinch_notes": [
       "Joe Mama Angie Daddy has clinched its division title and clinched a first-round bye and clinched a playoff spot.",
       "Non Regulators has clinched its division title and clinched a playoff spot."
