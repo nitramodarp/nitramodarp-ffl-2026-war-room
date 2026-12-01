@@ -300,7 +300,12 @@
         "fpts_against": 1646.1
       }
     ],
-    "sixth_seed_race_summary": "Dak to the Future holds the sixth seed with 1517.99 season points; mikelanta trails by 87.29 points; Pukachu Chews You trails by 90.64 points; Long Live King Henry  trails by 92.64 points."
+    "sixth_seed_race_summary": "Dak to the Future holds the sixth seed with 1517.99 season points; mikelanta trails by 87.29 points; Pukachu Chews You trails by 90.64 points; Long Live King Henry  trails by 92.64 points.",
+    "clinch_notes": [
+      "Joe Mama Angie Daddy has clinched its division title and clinched a first-round bye and clinched a playoff spot.",
+      "Non Regulators has clinched its division title and clinched a playoff spot."
+    ],
+    "clinch_basis": "Computed by exhaustive enumeration of the 12 remaining regular-season games; ties in record counted against the team; points-based seed 6 never used to clinch or eliminate. Top 2 seeds get byes."
   },
   "current_waiver_priority_order": [
     {
@@ -3721,8 +3726,8 @@
       "position": "RB",
       "player_dropped": "Kaelon Black",
       "used_waiver_priority": true,
-      "waiver_priority_before_move": 8,
-      "priority_cost_description": "spent a mid-tier priority slot (#8 of 12)",
+      "waiver_priority_before_move": 10,
+      "priority_cost_description": "was already near the back of the priority order (#10 of 12) \u2014 burning it cost next to nothing",
       "possible_handcuff_of": null,
       "confirmed_homer_transaction": false,
       "move_number_for_team": 1,
@@ -3793,7 +3798,7 @@
       "position": "QB",
       "player_dropped": "Aaron Rodgers",
       "used_waiver_priority": false,
-      "waiver_priority_before_move": 10,
+      "waiver_priority_before_move": 9,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "possible_handcuff_of": null,
       "confirmed_homer_transaction": false,
@@ -3811,7 +3816,7 @@
       "position": "QB",
       "player_dropped": "Bryce Young",
       "used_waiver_priority": false,
-      "waiver_priority_before_move": 10,
+      "waiver_priority_before_move": 9,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "possible_handcuff_of": null,
       "confirmed_homer_transaction": false,
@@ -3901,7 +3906,7 @@
       "position": "WR",
       "player_dropped": "Audric Estime",
       "used_waiver_priority": false,
-      "waiver_priority_before_move": 9,
+      "waiver_priority_before_move": 8,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "possible_handcuff_of": null,
       "confirmed_homer_transaction": false,
