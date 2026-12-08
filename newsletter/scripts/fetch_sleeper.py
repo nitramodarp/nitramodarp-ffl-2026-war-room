@@ -50,6 +50,26 @@ def get_matchups(week):
     return get(f"{BASE}/league/{LEAGUE_ID}/matchups/{week}")
 
 
+def build_h2h(through_week):
+    """Season head-to-head results: {(a, b): number of times roster a beat roster b},
+    from every completed week's matchups. Ties are ignored."""
+    h2h = {}
+    for wk in range(1, through_week + 1):
+        by_id = {}
+        for m in get_matchups(wk):
+            if m.get("matchup_id") is not None:
+                by_id.setdefault(m["matchup_id"], []).append(m)
+        for pair in by_id.values():
+            if len(pair) != 2:
+                continue
+            a, b = pair
+            if a["points"] > b["points"]:
+                h2h[(a["roster_id"], b["roster_id"])] = h2h.get((a["roster_id"], b["roster_id"]), 0) + 1
+            elif b["points"] > a["points"]:
+                h2h[(b["roster_id"], a["roster_id"])] = h2h.get((b["roster_id"], a["roster_id"]), 0) + 1
+    return h2h
+
+
 def get_transactions(week):
     return get(f"{BASE}/league/{LEAGUE_ID}/transactions/{week}")
 
@@ -172,7 +192,7 @@ def sixth_race_summary(sixth, bubble, outside):
     return "; ".join(parts) + "."
 
 
-def compute_playoff_picture(standings):
+def compute_playoff_picture(standings, h2h=None):
     """Real league format, confirmed directly:
     - The 3 division winners make the playoffs automatically, seeded 1-3
       by overall win-loss-tie record (regardless of division).
@@ -207,8 +227,11 @@ def compute_playoff_picture(standings):
 
     division_winners = []
     for div_teams in divisions.values():
-        winner = min(div_teams, key=lambda t: standings.index(t))  # standings already sorted by record
-        division_winners.append(winner)
+        from clinch import division_winner
+        w = {x["roster_id"]: x["wins"] + 0.5 * x.get("ties", 0) for x in div_teams}
+        fp = {x["roster_id"]: x["fpts"] for x in div_teams}
+        win_id = division_winner(list(w), w, fp, h2h)  # head-to-head, then points
+        division_winners.append(next(x for x in div_teams if x["roster_id"] == win_id))
     division_winners.sort(key=lambda t: (-t["wins"], -t["fpts"]))
 
     winner_roster_ids = {t["roster_id"] for t in division_winners}
@@ -792,7 +815,12 @@ def main():
     with open(PATHS["story_state"], "w") as f:
         json.dump(story_state, f, indent=2)
 
-    playoff_picture = compute_playoff_picture(standings)
+    try:
+        h2h = build_h2h(week_to_recap)
+    except Exception as e:
+        print(f"WARNING: could not build head-to-head records ({e}); division ties fall back to points.")
+        h2h = None
+    playoff_picture = compute_playoff_picture(standings, h2h)
     try:
         from clinch import compute_clinch
         playoff_start = int((league.get("settings") or {}).get("playoff_week_start") or 15)
@@ -806,7 +834,7 @@ def main():
         clinch = compute_clinch(standings, remaining)
         from clinch import compute_matchup_stakes
         playoff_picture["key_matchups"] = compute_matchup_stakes(
-            standings, remaining, games_played=week_to_recap) or []
+            standings, remaining, games_played=week_to_recap, h2h=h2h) or []
         playoff_picture["key_matchups_basis"] = (
             "Rough Monte Carlo estimates (20,000 simulations): each team scores around its season "
             "average each remaining week, results and the points-based seed follow from those scores. "
