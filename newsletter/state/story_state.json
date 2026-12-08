@@ -2,16 +2,16 @@
   "_comment": "Persistent narrative memory across weeks. generate_newsletter.py reads this before writing and updates it after \u2014 this is what lets week 8 remember week 3's joke instead of reading like a generic recap bot. Edit by hand anytime if the model tracks something wrong.",
   "last_week_updated": 13,
   "running_jokes": [
-    "The sixth playoff seed race isn't tight right now \u2014 Dak to the Future leads mikelanta by 87.29 points, with Pukachu Chews You and Long Live King Henry further back still.",
-    "mikelanta's week 9 free 49ers pickup is up to 44 cumulative points for zero cost, one of the quieter value adds of the season.",
-    "Joe Mama Angie Daddy has clinched its division, a bye, and a playoff spot, and Jahmyr Gibbs just posted the league's top individual score of the week at 50.7.",
-    "Pukachu Chews You won the week's closest game by 4.2 points while sitting Tyler Allgeier's 17.1 for Ladd McConkey's 4.8 \u2014 a real bench mistake for the second straight week.",
     "Meredith's Fan Club is now two straight weeks deep on real bench mistakes, most recently sitting a 34-point C.J. Stroud for 8.9 from Patrick Mahomes in a loss.",
     "The sixth playoff seed race isn't tight \u2014 Dak to the Future leads mikelanta by 87.29 points, with Pukachu Chews You and Long Live King Henry further back still.",
     "Joe Mama Angie Daddy has clinched its division, a bye, and a playoff spot, and Jahmyr Gibbs posted the league's top individual score of the week at 50.7.",
     "No bench mistake swung any result this week, a rare clean slate across the league.",
     "Screaming Eagles' free pickup of Cam Ward sits at 102.6 cumulative points since Week 11 \u2014 the season's clearest heist off the wire.",
-    "The sixth seed race remains lopsided: mikelanta's lead over Long Live King Henry is 62.45 points, with Broke Dak Mountain and demon44 further back still."
+    "The sixth seed race remains lopsided: mikelanta's lead over Long Live King Henry is 62.45 points, with Broke Dak Mountain and demon44 further back still.",
+    "The sixth playoff seed race remains lopsided: mikelanta leads Long Live King Henry by 62.45 points, with Broke Dak Mountain and demon44 further back still.",
+    "Screaming Eagles' free pickup of Cam Ward is up to 102.6 cumulative points since Week 11, still the clearest heist of the season off the wire.",
+    "No game in the league was within 10 points this week \u2014 the second quiet week in a row for drama at the top of the margin sheet.",
+    "Long Live King Henry churned through five transactions this week, including adding and then dropping both Will Shipley and Sam Roush within the same week."
   ],
   "streaks": {
     "Chuba Bucky Doo": "Two straight weeks with a real bench mistake, most recently 13.3 points left on the bench, in a 26.5-point win.",
@@ -19,11 +19,11 @@
     "Meredith's Fan Club": "1-1, lost by nearly 32 with a scoreless Puka Nacua in the lineup",
     "Screaming Eagles": "Cam Ward's free Week 11 pickup is up to 102.6 cumulative points, the league's standout waiver value this season.",
     "Broke Dak Mountain": "Lost the week's closest game and now needs a win over Silverbacks to keep its playoff odds alive, per the simulation data.",
-    "Long Live King Henry ": "Holding the sixth playoff seed, now by a wider 87.29-point margin over the next closest team.",
+    "Long Live King Henry ": "Trails mikelanta for the sixth seed by 62.45 points after a loss to Bucky Around and Find Out.",
     "Waffle House": "First real bench mistake of this stretch, a 12.7-point miss (Quentin Johnston over Malik Washington), in a 106.95-point loss.",
     "Pukachu Chews You": "Won the week's closest game, 4.2 points over Silverbacks, but it's the second straight week with a real bench mistake (12.3-point miss, Allgeier over McConkey).",
-    "Dak to the Future": "Currently holds the sixth playoff seed by season points, leading mikelanta by 87.29.",
-    "Joe Mama Angie Daddy": "Has clinched its division, a bye, and a playoff spot despite dropping this week's game by 39 points.",
+    "Dak to the Future": "Delivered the week's biggest blowout, 61.1 points over Meredith's Fan Club.",
+    "Joe Mama Angie Daddy": "Has clinched its division, a bye, and a playoff spot despite dropping this week's game by nearly 39 points.",
     "demon44": "Two straight weeks with a real bench mistake, a 0.6-point miss, in a loss.",
     "Silverbacks": "Won the week's closest game, 13.75 points over Long Live King Henry.",
     "Meredith\u2019s Fan Club": "Two straight weeks with a real bench mistake, most recently a 25.1-point miss (Stroud over Mahomes), in a 17.9-point loss.",
@@ -1472,6 +1472,6 @@
     "10": 1794915574000,
     "11": 1795524239767,
     "12": 1796149482652,
-    "13": 1796731753009
+    "13": 1796755195684
   }
 }
