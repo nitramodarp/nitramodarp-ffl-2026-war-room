@@ -1,34 +1,34 @@
 {
   "_comment": "Persistent narrative memory across weeks. generate_newsletter.py reads this before writing and updates it after \u2014 this is what lets week 8 remember week 3's joke instead of reading like a generic recap bot. Edit by hand anytime if the model tracks something wrong.",
-  "last_week_updated": 13,
+  "last_week_updated": 14,
   "running_jokes": [
-    "Meredith's Fan Club is now two straight weeks deep on real bench mistakes, most recently sitting a 34-point C.J. Stroud for 8.9 from Patrick Mahomes in a loss.",
-    "The sixth playoff seed race isn't tight \u2014 Dak to the Future leads mikelanta by 87.29 points, with Pukachu Chews You and Long Live King Henry further back still.",
-    "Joe Mama Angie Daddy has clinched its division, a bye, and a playoff spot, and Jahmyr Gibbs posted the league's top individual score of the week at 50.7.",
-    "No bench mistake swung any result this week, a rare clean slate across the league.",
     "Screaming Eagles' free pickup of Cam Ward sits at 102.6 cumulative points since Week 11 \u2014 the season's clearest heist off the wire.",
     "The sixth seed race remains lopsided: mikelanta's lead over Long Live King Henry is 62.45 points, with Broke Dak Mountain and demon44 further back still.",
     "The sixth playoff seed race remains lopsided: mikelanta leads Long Live King Henry by 62.45 points, with Broke Dak Mountain and demon44 further back still.",
     "Screaming Eagles' free pickup of Cam Ward is up to 102.6 cumulative points since Week 11, still the clearest heist of the season off the wire.",
     "No game in the league was within 10 points this week \u2014 the second quiet week in a row for drama at the top of the margin sheet.",
-    "Long Live King Henry churned through five transactions this week, including adding and then dropping both Will Shipley and Sam Roush within the same week."
+    "Long Live King Henry churned through five transactions this week, including adding and then dropping both Will Shipley and Sam Roush within the same week.",
+    "The sixth playoff seed race tightened this week: mikelanta's lead over Long Live King Henry is down to 53.65 points, with Broke Dak Mountain (72.0 back) and demon44 (178.05 back) further behind.",
+    "mikelanta's bench decision this week (Chase Brown's 20 points sitting while Audric Estime's 0.8 started) was the first real bench mistake logged for that team this stretch, and it cost them the game by 19.2 points in an 8.8-point loss.",
+    "Dak to the Future's in-season waiver addition of Bryce Young posted 45.3 points in its very first week on the roster, immediately the best single-week return of any new pickup this week.",
+    "Joe Mama Angie Daddy churned through four moves at three positions in a single week, including adding and then dropping Mike Gesicki within the same week."
   ],
   "streaks": {
     "Chuba Bucky Doo": "Two straight weeks with a real bench mistake, most recently 13.3 points left on the bench, in a 26.5-point win.",
-    "mikelanta": "Holds the sixth playoff seed by season points, leading Long Live King Henry by 62.45.",
+    "mikelanta": "First real bench mistake of this stretch, a 19.2-point miss (Chase Brown over Audric Estime), in an 8.8-point loss.",
     "Meredith's Fan Club": "1-1, lost by nearly 32 with a scoreless Puka Nacua in the lineup",
     "Screaming Eagles": "Cam Ward's free Week 11 pickup is up to 102.6 cumulative points, the league's standout waiver value this season.",
     "Broke Dak Mountain": "Lost the week's closest game and now needs a win over Silverbacks to keep its playoff odds alive, per the simulation data.",
-    "Long Live King Henry ": "Trails mikelanta for the sixth seed by 62.45 points after a loss to Bucky Around and Find Out.",
+    "Long Live King Henry ": "Won the week's only close game, 8.8 points over mikelanta.",
     "Waffle House": "First real bench mistake of this stretch, a 12.7-point miss (Quentin Johnston over Malik Washington), in a 106.95-point loss.",
     "Pukachu Chews You": "Won the week's closest game, 4.2 points over Silverbacks, but it's the second straight week with a real bench mistake (12.3-point miss, Allgeier over McConkey).",
-    "Dak to the Future": "Delivered the week's biggest blowout, 61.1 points over Meredith's Fan Club.",
-    "Joe Mama Angie Daddy": "Has clinched its division, a bye, and a playoff spot despite dropping this week's game by nearly 39 points.",
+    "Dak to the Future": "Bryce Young's in-season pickup scored 45.3 in his first week on the roster.",
+    "Joe Mama Angie Daddy": "Still the league's best record at 12-2 despite a modest 31.05-point win this week.",
     "demon44": "Two straight weeks with a real bench mistake, a 0.6-point miss, in a loss.",
     "Silverbacks": "Won the week's closest game, 13.75 points over Long Live King Henry.",
     "Meredith\u2019s Fan Club": "Two straight weeks with a real bench mistake, most recently a 25.1-point miss (Stroud over Mahomes), in a 17.9-point loss.",
     "Non Regulators": "Delivered the week's biggest blowout, 43.35 points over mikelanta, and has clinched its division and a playoff spot.",
-    "Bucky Around and Find Out": "Has clinched its division, a bye, and a playoff spot."
+    "Bucky Around and Find Out": "Delivered the week's biggest blowout, 56.25 points over Waffle House is Closed."
   },
   "notable_quotes": [],
   "season_awards_tracker": {
@@ -40,177 +40,6 @@
   },
   "transaction_tracking": [
     {
-      "week_added": 9,
-      "roster_id": 1,
-      "team_name": "Non Regulators",
-      "player_added": "New York Giants",
-      "player_added_id": "NYG",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 4,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 16.0,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        9,
-        10,
-        11,
-        12,
-        13
-      ]
-    },
-    {
-      "week_added": 9,
-      "roster_id": 6,
-      "team_name": "Long Live King Henry ",
-      "player_added": "New Orleans Saints",
-      "player_added_id": "NO",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 6,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 6.0,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        9,
-        10,
-        11,
-        12,
-        13
-      ]
-    },
-    {
-      "week_added": 9,
-      "roster_id": 9,
-      "team_name": "mikelanta",
-      "player_added": "San Francisco 49ers",
-      "player_added_id": "SF",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 10,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 22.0,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        9,
-        10,
-        11,
-        12,
-        13
-      ]
-    },
-    {
-      "week_added": 9,
-      "roster_id": 7,
-      "team_name": "Meredith\u2019s Fan Club",
-      "player_added": "Chicago Bears",
-      "player_added_id": "CHI",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 5,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 51.0,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        9,
-        10,
-        11,
-        12,
-        13
-      ]
-    },
-    {
-      "week_added": 9,
-      "roster_id": 5,
-      "team_name": "Silverbacks",
-      "player_added": "Ryan Flournoy",
-      "player_added_id": "11783",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 12,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 6.3,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        9,
-        10,
-        11,
-        12,
-        13
-      ]
-    },
-    {
-      "week_added": 9,
-      "roster_id": 9,
-      "team_name": "mikelanta",
-      "player_added": "Audric Estime",
-      "player_added_id": "11579",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 10,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        9,
-        10,
-        11,
-        12,
-        13
-      ]
-    },
-    {
-      "week_added": 9,
-      "roster_id": 10,
-      "team_name": "Pukachu Chews You",
-      "player_added": "Buffalo Bills",
-      "player_added_id": "BUF",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 8,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 44.0,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        9,
-        10,
-        11,
-        12,
-        13
-      ]
-    },
-    {
-      "week_added": 9,
-      "roster_id": 9,
-      "team_name": "mikelanta",
-      "player_added": "DeMario Douglas",
-      "player_added_id": "9501",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 10,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 12.7,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        9,
-        10,
-        11,
-        12,
-        13
-      ]
-    },
-    {
-      "week_added": 9,
-      "roster_id": 8,
-      "team_name": "Dak to the Future",
-      "player_added": "Keon Coleman",
-      "player_added_id": "11637",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 11,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 7.500000000000001,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        9,
-        10,
-        11,
-        12,
-        13
-      ]
-    },
-    {
       "week_added": 10,
       "roster_id": 12,
       "team_name": "Screaming Eagles",
@@ -220,12 +49,13 @@
       "waiver_priority_at_add": 6,
       "priority_cost_description": "spent a mid-tier priority slot (#6 of 12)",
       "cumulative_points_since_add": 1.0,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -238,12 +68,13 @@
       "waiver_priority_at_add": 3,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -256,12 +87,13 @@
       "waiver_priority_at_add": 7,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 25.0,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -274,12 +106,13 @@
       "waiver_priority_at_add": 8,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -292,12 +125,13 @@
       "waiver_priority_at_add": 8,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 17.0,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -310,12 +144,13 @@
       "waiver_priority_at_add": 12,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 3.2,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -328,12 +163,13 @@
       "waiver_priority_at_add": 12,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 7.4,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -346,12 +182,13 @@
       "waiver_priority_at_add": 4,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 10.9,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -364,12 +201,13 @@
       "waiver_priority_at_add": 8,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 28.4,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -382,12 +220,13 @@
       "waiver_priority_at_add": 5,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -399,13 +238,14 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 2,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 30.0,
-      "weeks_tracked": 4,
+      "cumulative_points_since_add": 29.0,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -418,12 +258,13 @@
       "waiver_priority_at_add": 8,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 19.3,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -436,12 +277,13 @@
       "waiver_priority_at_add": 5,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 2.7,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -454,12 +296,13 @@
       "waiver_priority_at_add": 7,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 2.5,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -472,12 +315,13 @@
       "waiver_priority_at_add": 1,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 22.6,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -490,12 +334,13 @@
       "waiver_priority_at_add": 1,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 26.0,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -508,12 +353,13 @@
       "waiver_priority_at_add": 1,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 9.1,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -526,12 +372,13 @@
       "waiver_priority_at_add": 3,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 1.4,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -544,11 +391,12 @@
       "waiver_priority_at_add": 9,
       "priority_cost_description": "spent a mid-tier priority slot (#9 of 12)",
       "cumulative_points_since_add": 1.6,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -561,11 +409,12 @@
       "waiver_priority_at_add": 9,
       "priority_cost_description": "spent a mid-tier priority slot (#9 of 12)",
       "cumulative_points_since_add": 16.0,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -578,11 +427,12 @@
       "waiver_priority_at_add": 8,
       "priority_cost_description": "spent a mid-tier priority slot (#8 of 12)",
       "cumulative_points_since_add": 1.3,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -594,12 +444,13 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 11,
       "priority_cost_description": "was already near the back of the priority order (#11 of 12) \u2014 burning it cost next to nothing",
-      "cumulative_points_since_add": 17.7,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 21.9,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -612,11 +463,12 @@
       "waiver_priority_at_add": 7,
       "priority_cost_description": "spent a mid-tier priority slot (#7 of 12)",
       "cumulative_points_since_add": 25.700000000000003,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -628,12 +480,13 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 6,
       "priority_cost_description": "spent a mid-tier priority slot (#6 of 12)",
-      "cumulative_points_since_add": 56.9,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 81.2,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -645,12 +498,13 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 7,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 40.4,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 57.3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -662,12 +516,13 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 6,
       "priority_cost_description": "spent a mid-tier priority slot (#6 of 12)",
-      "cumulative_points_since_add": 13.7,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 20.7,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -679,12 +534,13 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 7,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 22.0,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 28.0,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -696,12 +552,13 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 5,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 14.200000000000001,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 28.9,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -713,12 +570,13 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 12,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 102.60000000000001,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 132.70000000000002,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -730,12 +588,13 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 12,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 24.8,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 27.400000000000002,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -748,11 +607,12 @@
       "waiver_priority_at_add": 3,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -765,11 +625,12 @@
       "waiver_priority_at_add": 3,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -782,11 +643,12 @@
       "waiver_priority_at_add": 10,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 4.2,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -798,12 +660,13 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 3,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 4.1,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 12.1,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -816,11 +679,12 @@
       "waiver_priority_at_add": 9,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 10.2,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -832,12 +696,13 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 9,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 53.0,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 59.0,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -850,11 +715,12 @@
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.8,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -867,11 +733,12 @@
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 16.6,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -884,11 +751,12 @@
       "waiver_priority_at_add": 4,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -900,11 +768,12 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 11,
       "priority_cost_description": "was already near the back of the priority order (#11 of 12) \u2014 burning it cost next to nothing",
-      "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 2,
+      "cumulative_points_since_add": 3.4,
+      "weeks_tracked": 3,
       "weeks_counted": [
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -917,10 +786,11 @@
       "waiver_priority_at_add": 12,
       "priority_cost_description": "was already near the back of the priority order (#12 of 12) \u2014 burning it cost next to nothing",
       "cumulative_points_since_add": 4.2,
-      "weeks_tracked": 2,
+      "weeks_tracked": 3,
       "weeks_counted": [
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -932,11 +802,12 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 11,
       "priority_cost_description": "was already near the back of the priority order (#11 of 12) \u2014 burning it cost next to nothing",
-      "cumulative_points_since_add": 10.8,
-      "weeks_tracked": 2,
+      "cumulative_points_since_add": 35.3,
+      "weeks_tracked": 3,
       "weeks_counted": [
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -948,11 +819,12 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 8,
       "priority_cost_description": "spent a mid-tier priority slot (#8 of 12)",
-      "cumulative_points_since_add": 15.2,
-      "weeks_tracked": 2,
+      "cumulative_points_since_add": 28.299999999999997,
+      "weeks_tracked": 3,
       "weeks_counted": [
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -964,11 +836,12 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 12,
       "priority_cost_description": "was already near the back of the priority order (#12 of 12) \u2014 burning it cost next to nothing",
-      "cumulative_points_since_add": 26.0,
-      "weeks_tracked": 2,
+      "cumulative_points_since_add": 40.0,
+      "weeks_tracked": 3,
       "weeks_counted": [
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -981,10 +854,11 @@
       "waiver_priority_at_add": 3,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.8,
-      "weeks_tracked": 2,
+      "weeks_tracked": 3,
       "weeks_counted": [
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -997,10 +871,11 @@
       "waiver_priority_at_add": 11,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 16.0,
-      "weeks_tracked": 2,
+      "weeks_tracked": 3,
       "weeks_counted": [
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -1012,11 +887,12 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 10,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 16.7,
-      "weeks_tracked": 2,
+      "cumulative_points_since_add": 29.15,
+      "weeks_tracked": 3,
       "weeks_counted": [
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -1029,10 +905,11 @@
       "waiver_priority_at_add": 10,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 23.1,
-      "weeks_tracked": 2,
+      "weeks_tracked": 3,
       "weeks_counted": [
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -1045,10 +922,11 @@
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 1.6,
-      "weeks_tracked": 2,
+      "weeks_tracked": 3,
       "weeks_counted": [
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -1060,11 +938,12 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 10.8,
-      "weeks_tracked": 2,
+      "cumulative_points_since_add": 18.200000000000003,
+      "weeks_tracked": 3,
       "weeks_counted": [
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -1077,10 +956,11 @@
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.6,
-      "weeks_tracked": 2,
+      "weeks_tracked": 3,
       "weeks_counted": [
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -1092,11 +972,12 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 12,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 17.6,
-      "weeks_tracked": 2,
+      "cumulative_points_since_add": 23.400000000000002,
+      "weeks_tracked": 3,
       "weeks_counted": [
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -1109,10 +990,11 @@
       "waiver_priority_at_add": 9,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 1.2,
-      "weeks_tracked": 2,
+      "weeks_tracked": 3,
       "weeks_counted": [
         12,
-        13
+        13,
+        14
       ]
     },
     {
@@ -1124,10 +1006,11 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 9,
       "priority_cost_description": "spent a mid-tier priority slot (#9 of 12)",
-      "cumulative_points_since_add": 4.8,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 12.0,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1140,9 +1023,10 @@
       "waiver_priority_at_add": 6,
       "priority_cost_description": "spent a mid-tier priority slot (#6 of 12)",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 1,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1154,10 +1038,11 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 11,
       "priority_cost_description": "was already near the back of the priority order (#11 of 12) \u2014 burning it cost next to nothing",
-      "cumulative_points_since_add": 14.0,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 15.0,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1169,10 +1054,11 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 12,
       "priority_cost_description": "was already near the back of the priority order (#12 of 12) \u2014 burning it cost next to nothing",
-      "cumulative_points_since_add": 6.8,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 13.1,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1185,9 +1071,10 @@
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 3.4,
-      "weeks_tracked": 1,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1200,9 +1087,10 @@
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 1,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1215,9 +1103,10 @@
       "waiver_priority_at_add": 3,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 3.6,
-      "weeks_tracked": 1,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1229,10 +1118,11 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 4,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 13.0,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 26.0,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1245,9 +1135,10 @@
       "waiver_priority_at_add": 8,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 7.0,
-      "weeks_tracked": 1,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1259,10 +1150,11 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 9,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 19.35,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 23.0,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1274,10 +1166,11 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 9,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 5.0,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 24.0,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1289,10 +1182,11 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 5,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 1.7,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 9.4,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1304,10 +1198,11 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 8,
       "priority_cost_description": "spent a mid-tier priority slot (#8 of 12)",
-      "cumulative_points_since_add": 11.2,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 12.5,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1319,10 +1214,11 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 4.3,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 9.5,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1335,9 +1231,10 @@
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 7.9,
-      "weeks_tracked": 1,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1350,9 +1247,10 @@
       "waiver_priority_at_add": 11,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 1,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1365,9 +1263,10 @@
       "waiver_priority_at_add": 11,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 3.1,
-      "weeks_tracked": 1,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        13
+        13,
+        14
       ]
     },
     {
@@ -1379,36 +1278,202 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 9,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 10.7,
+      "cumulative_points_since_add": 17.9,
+      "weeks_tracked": 2,
+      "weeks_counted": [
+        13,
+        14
+      ]
+    },
+    {
+      "week_added": 14,
+      "roster_id": 8,
+      "team_name": "Dak to the Future",
+      "player_added": "Bryce Young",
+      "player_added_id": "9228",
+      "used_waiver_priority": true,
+      "waiver_priority_at_add": 4,
+      "priority_cost_description": "spent a mid-tier priority slot (#4 of 12)",
+      "cumulative_points_since_add": 45.3,
       "weeks_tracked": 1,
       "weeks_counted": [
-        13
+        14
+      ]
+    },
+    {
+      "week_added": 14,
+      "roster_id": 9,
+      "team_name": "mikelanta",
+      "player_added": "Audric Estime",
+      "player_added_id": "11579",
+      "used_waiver_priority": true,
+      "waiver_priority_at_add": 10,
+      "priority_cost_description": "was already near the back of the priority order (#10 of 12) \u2014 burning it cost next to nothing",
+      "cumulative_points_since_add": 0.8,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        14
+      ]
+    },
+    {
+      "week_added": 14,
+      "roster_id": 11,
+      "team_name": "demon44",
+      "player_added": "Shedeur Sanders",
+      "player_added_id": "12524",
+      "used_waiver_priority": true,
+      "waiver_priority_at_add": 12,
+      "priority_cost_description": "was already near the back of the priority order (#12 of 12) \u2014 burning it cost next to nothing",
+      "cumulative_points_since_add": 21.05,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        14
+      ]
+    },
+    {
+      "week_added": 14,
+      "roster_id": 2,
+      "team_name": "Joe Mama Angie Daddy",
+      "player_added": "Isiah Pacheco",
+      "player_added_id": "8205",
+      "used_waiver_priority": false,
+      "waiver_priority_at_add": 3,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "cumulative_points_since_add": 8.2,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        14
+      ]
+    },
+    {
+      "week_added": 14,
+      "roster_id": 2,
+      "team_name": "Joe Mama Angie Daddy",
+      "player_added": "Mike Gesicki",
+      "player_added_id": "4993",
+      "used_waiver_priority": false,
+      "waiver_priority_at_add": 3,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "cumulative_points_since_add": 0.0,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        14
+      ]
+    },
+    {
+      "week_added": 14,
+      "roster_id": 2,
+      "team_name": "Joe Mama Angie Daddy",
+      "player_added": "Buffalo Bills",
+      "player_added_id": "BUF",
+      "used_waiver_priority": false,
+      "waiver_priority_at_add": 3,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "cumulative_points_since_add": -4.0,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        14
+      ]
+    },
+    {
+      "week_added": 14,
+      "roster_id": 2,
+      "team_name": "Joe Mama Angie Daddy",
+      "player_added": "New York Jets",
+      "player_added_id": "NYJ",
+      "used_waiver_priority": false,
+      "waiver_priority_at_add": 3,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "cumulative_points_since_add": 0.0,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        14
+      ]
+    },
+    {
+      "week_added": 14,
+      "roster_id": 1,
+      "team_name": "Bucky Around and Find Out",
+      "player_added": "Cade Otton",
+      "player_added_id": "8111",
+      "used_waiver_priority": false,
+      "waiver_priority_at_add": 7,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "cumulative_points_since_add": 18.0,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        14
+      ]
+    },
+    {
+      "week_added": 14,
+      "roster_id": 7,
+      "team_name": "Meredith\u2019s Fan Club",
+      "player_added": "Tre' Harris",
+      "player_added_id": "12509",
+      "used_waiver_priority": false,
+      "waiver_priority_at_add": 5,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "cumulative_points_since_add": 0.0,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        14
+      ]
+    },
+    {
+      "week_added": 14,
+      "roster_id": 7,
+      "team_name": "Meredith\u2019s Fan Club",
+      "player_added": "Makai Lemon",
+      "player_added_id": "13294",
+      "used_waiver_priority": false,
+      "waiver_priority_at_add": 5,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "cumulative_points_since_add": 6.7,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        14
+      ]
+    },
+    {
+      "week_added": 14,
+      "roster_id": 8,
+      "team_name": "Dak to the Future",
+      "player_added": "Raheim Sanders",
+      "player_added_id": "12472",
+      "used_waiver_priority": false,
+      "waiver_priority_at_add": 4,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "cumulative_points_since_add": 24.7,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        14
       ]
     }
   ],
   "last_known_waiver_priority": {
-    "1": 7,
+    "1": 6,
     "2": 3,
     "3": 2,
     "4": 1,
-    "5": 9,
-    "6": 8,
-    "7": 5,
-    "8": 4,
-    "9": 10,
-    "10": 11,
+    "5": 8,
+    "6": 7,
+    "7": 4,
+    "8": 10,
+    "9": 11,
+    "10": 9,
     "11": 12,
-    "12": 6
+    "12": 5
   },
   "bench_mistake_streaks": {
     "Joe Mama Angie Daddy": {
       "consecutive_weeks": 0,
-      "last_week_counted": 13,
+      "last_week_counted": 14,
       "last_mistake": null
     },
     "Broke Dak Mountain": {
       "consecutive_weeks": 0,
-      "last_week_counted": 13,
+      "last_week_counted": 14,
       "last_mistake": null
     },
     "Waffle House": {
@@ -1418,42 +1483,48 @@
     },
     "Silverbacks": {
       "consecutive_weeks": 0,
-      "last_week_counted": 13,
+      "last_week_counted": 14,
       "last_mistake": null
     },
     "Long Live King Henry ": {
       "consecutive_weeks": 0,
-      "last_week_counted": 13,
+      "last_week_counted": 14,
       "last_mistake": null
     },
     "Meredith\u2019s Fan Club": {
       "consecutive_weeks": 0,
-      "last_week_counted": 13,
+      "last_week_counted": 14,
       "last_mistake": null
     },
     "Dak to the Future": {
       "consecutive_weeks": 0,
-      "last_week_counted": 13,
+      "last_week_counted": 14,
       "last_mistake": null
     },
     "mikelanta": {
-      "consecutive_weeks": 0,
-      "last_week_counted": 13,
-      "last_mistake": null
+      "consecutive_weeks": 1,
+      "last_week_counted": 14,
+      "last_mistake": {
+        "benched_player": "Chase Brown",
+        "benched_points": 20.0,
+        "started_instead": "Audric Estime",
+        "started_points": 0.8,
+        "margin": 19.2
+      }
     },
     "Pukachu Chews You": {
       "consecutive_weeks": 0,
-      "last_week_counted": 13,
+      "last_week_counted": 14,
       "last_mistake": null
     },
     "demon44": {
       "consecutive_weeks": 0,
-      "last_week_counted": 13,
+      "last_week_counted": 14,
       "last_mistake": null
     },
     "Screaming Eagles": {
       "consecutive_weeks": 0,
-      "last_week_counted": 13,
+      "last_week_counted": 14,
       "last_mistake": null
     },
     "Chuba Bucky Doo": {
@@ -1472,6 +1543,7 @@
     "10": 1794915574000,
     "11": 1795524239767,
     "12": 1796149482652,
-    "13": 1796755195684
+    "13": 1796755195684,
+    "14": 1797337069330
   }
 }
