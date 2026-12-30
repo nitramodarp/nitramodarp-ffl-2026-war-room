@@ -1,7 +1,7 @@
 {
   "season": "2026",
-  "week_recapped": 15,
-  "week_upcoming": 16,
+  "week_recapped": 16,
+  "week_upcoming": 17,
   "standings": [
     {
       "roster_id": 2,
@@ -192,20 +192,20 @@
     },
     {
       "priority": 10,
-      "team_name": "mikelanta"
+      "team_name": "Pukachu Chews You"
     },
     {
       "priority": 11,
-      "team_name": "Joe Mama Angie Daddy"
+      "team_name": "mikelanta"
     },
     {
       "priority": 12,
-      "team_name": "Pukachu Chews You"
+      "team_name": "Joe Mama Angie Daddy"
     }
   ],
   "matchups_recap": [
     {
-      "points": 146.6,
+      "points": 128.35,
       "players": [
         "11566",
         "11584",
@@ -226,59 +226,59 @@
       ],
       "roster_id": 1,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 2,
       "starters": [
         "1166",
-        "12469",
+        "6806",
         "7594",
         "9488",
         "6794",
         "8130",
-        "2216",
         "12492",
+        "9756",
         "CLE"
       ],
       "starters_points": [
-        32.4,
-        7.2,
-        26.5,
-        16.0,
-        16.4,
-        10.1,
-        13.1,
-        18.9,
-        6.0
+        17.65,
+        9.4,
+        17.7,
+        23.7,
+        8.9,
+        3.2,
+        23.1,
+        4.7,
+        20.0
       ],
       "players_points": {
-        "11566": 23.7,
+        "11566": 18.6,
         "11584": 0.0,
-        "11588": 1.5,
-        "1166": 32.4,
-        "12469": 7.2,
-        "12492": 18.9,
-        "2216": 13.1,
+        "11588": 0.0,
+        "1166": 17.65,
+        "12469": 6.6,
+        "12492": 23.1,
+        "2216": 0.0,
         "5892": 0.0,
-        "6794": 16.4,
-        "6797": 31.35,
-        "6806": 6.1,
-        "7594": 26.5,
-        "8130": 10.1,
-        "9488": 16.0,
-        "9756": 21.1,
-        "CLE": 6.0
+        "6794": 8.9,
+        "6797": 26.05,
+        "6806": 9.4,
+        "7594": 17.7,
+        "8130": 3.2,
+        "9488": 23.7,
+        "9756": 4.7,
+        "CLE": 20.0
       },
       "team_name": "Bucky Around and Find Out",
-      "opponent_team_name": null,
-      "opponent_points": null,
-      "result": null,
-      "margin": null,
+      "opponent_team_name": "mikelanta",
+      "opponent_points": 101.5,
+      "margin": 26.85,
+      "result": "W",
       "bench_gap_not_decisive": null,
       "players_resolved": [
         {
           "player_id": "11566",
           "name": "Jayden Daniels",
           "position": "QB",
-          "points": 23.7,
+          "points": 18.6,
           "started": false
         },
         {
@@ -292,36 +292,36 @@
           "player_id": "11588",
           "name": "Jawhar Jordan",
           "position": "RB",
-          "points": 1.5,
+          "points": 0,
           "started": false
         },
         {
           "player_id": "1166",
           "name": "Kirk Cousins",
           "position": "QB",
-          "points": 32.4,
+          "points": 17.65,
           "started": true
         },
         {
           "player_id": "12469",
           "name": "Dylan Sampson",
           "position": "RB",
-          "points": 7.2,
-          "started": true
+          "points": 6.6,
+          "started": false
         },
         {
           "player_id": "12492",
           "name": "Pat Bryant",
           "position": "WR",
-          "points": 18.9,
+          "points": 23.1,
           "started": true
         },
         {
           "player_id": "2216",
           "name": "Mike Evans",
           "position": "WR",
-          "points": 13.1,
-          "started": true
+          "points": 0,
+          "started": false
         },
         {
           "player_id": "5892",
@@ -334,74 +334,76 @@
           "player_id": "6794",
           "name": "Justin Jefferson",
           "position": "WR",
-          "points": 16.4,
+          "points": 8.9,
           "started": true
         },
         {
           "player_id": "6797",
           "name": "Justin Herbert",
           "position": "QB",
-          "points": 31.35,
+          "points": 26.05,
           "started": false
         },
         {
           "player_id": "6806",
           "name": "J.K. Dobbins",
           "position": "RB",
-          "points": 6.1,
-          "started": false
+          "points": 9.4,
+          "started": true
         },
         {
           "player_id": "7594",
           "name": "Chuba Hubbard",
           "position": "RB",
-          "points": 26.5,
+          "points": 17.7,
           "started": true
         },
         {
           "player_id": "8130",
           "name": "Trey McBride",
           "position": "TE",
-          "points": 10.1,
+          "points": 3.2,
           "started": true
         },
         {
           "player_id": "9488",
           "name": "Jaxon Smith-Njigba",
           "position": "WR",
-          "points": 16.0,
+          "points": 23.7,
           "started": true
         },
         {
           "player_id": "9756",
           "name": "Jordan Addison",
           "position": "WR",
-          "points": 21.1,
-          "started": false
+          "points": 4.7,
+          "started": true
         },
         {
           "player_id": "CLE",
           "name": "Cleveland Browns",
           "position": "DEF",
-          "points": 6.0,
+          "points": 20.0,
           "started": true
         }
       ],
       "top_scorer_on_roster": {
-        "player_id": "1166",
-        "name": "Kirk Cousins",
+        "player_id": "6797",
+        "name": "Justin Herbert",
         "position": "QB",
-        "points": 32.4,
-        "started": true
+        "points": 26.05,
+        "started": false
       },
       "bench_mistake": null,
       "bench_gap_starter_scored_zero": null,
-      "playoff_game": false
+      "playoff_game": true,
+      "playoff_round": "semifinals"
     },
     {
-      "points": 136.25,
+      "points": 127.85,
       "players": [
-        "11583",
+        "11729",
+        "12499",
         "13414",
         "1466",
         "5872",
@@ -411,7 +413,6 @@
         "7611",
         "8137",
         "8183",
-        "8205",
         "8207",
         "9221",
         "9487",
@@ -420,189 +421,183 @@
       ],
       "roster_id": 2,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 1,
       "starters": [
         "6770",
-        "9221",
         "7588",
-        "8137",
+        "9221",
         "6801",
+        "9487",
         "1466",
         "7611",
-        "9487",
+        "8137",
         "SEA"
       ],
       "starters_points": [
-        25.75,
-        32.7,
-        8.8,
-        11.5,
-        19.6,
-        8.7,
-        14.4,
-        5.8,
-        9.0
+        34.65,
+        5.4,
+        24.4,
+        7.8,
+        0.9,
+        9.0,
+        6.4,
+        28.3,
+        11.0
       ],
       "players_points": {
-        "11583": 4.5,
-        "13414": 10.1,
-        "1466": 8.7,
-        "5872": 7.5,
-        "6770": 25.75,
-        "6801": 19.6,
-        "7588": 8.8,
-        "7611": 14.4,
-        "8137": 11.5,
-        "8183": 37.85,
-        "8205": 0.0,
-        "8207": 0.0,
-        "9221": 32.7,
-        "9487": 5.8,
-        "BUF": 3.0,
-        "SEA": 9.0
+        "11729": 4.2,
+        "12499": 5.7,
+        "13414": 1.0,
+        "1466": 9.0,
+        "5872": 0.0,
+        "6770": 34.65,
+        "6801": 7.8,
+        "7588": 5.4,
+        "7611": 6.4,
+        "8137": 28.3,
+        "8183": 6.7,
+        "8207": 3.1,
+        "9221": 24.4,
+        "9487": 0.9,
+        "BUF": 5.0,
+        "SEA": 11.0
       },
       "team_name": "Joe Mama Angie Daddy",
-      "opponent_team_name": null,
-      "opponent_points": null,
-      "result": null,
-      "margin": null,
-      "bench_gap_not_decisive": {
-        "benched_player": "Brock Purdy",
-        "benched_points": 37.85,
-        "started_instead": "Joe Burrow",
-        "started_points": 25.75,
-        "margin": 12.1
-      },
+      "opponent_team_name": "Screaming Eagles",
+      "opponent_points": 90.4,
+      "margin": 37.45,
+      "result": "W",
+      "bench_gap_not_decisive": null,
       "players_resolved": [
         {
-          "player_id": "11583",
-          "name": "Jonathon Brooks",
+          "player_id": "11729",
+          "name": "Sione Vaki",
           "position": "RB",
-          "points": 4.5,
+          "points": 4.2,
+          "started": false
+        },
+        {
+          "player_id": "12499",
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "points": 5.7,
           "started": false
         },
         {
           "player_id": "13414",
           "name": "Kaelon Black",
           "position": "RB",
-          "points": 10.1,
+          "points": 1.0,
           "started": false
         },
         {
           "player_id": "1466",
           "name": "Travis Kelce",
           "position": "TE",
-          "points": 8.7,
+          "points": 9.0,
           "started": true
         },
         {
           "player_id": "5872",
           "name": "Deebo Samuel",
           "position": "WR",
-          "points": 7.5,
+          "points": 0,
           "started": false
         },
         {
           "player_id": "6770",
           "name": "Joe Burrow",
           "position": "QB",
-          "points": 25.75,
+          "points": 34.65,
           "started": true
         },
         {
           "player_id": "6801",
           "name": "Tee Higgins",
           "position": "WR",
-          "points": 19.6,
+          "points": 7.8,
           "started": true
         },
         {
           "player_id": "7588",
           "name": "Javonte Williams",
           "position": "RB",
-          "points": 8.8,
+          "points": 5.4,
           "started": true
         },
         {
           "player_id": "7611",
           "name": "Rhamondre Stevenson",
           "position": "RB",
-          "points": 14.4,
+          "points": 6.4,
           "started": true
         },
         {
           "player_id": "8137",
           "name": "George Pickens",
           "position": "WR",
-          "points": 11.5,
+          "points": 28.3,
           "started": true
         },
         {
           "player_id": "8183",
           "name": "Brock Purdy",
           "position": "QB",
-          "points": 37.85,
-          "started": false
-        },
-        {
-          "player_id": "8205",
-          "name": "Isiah Pacheco",
-          "position": "RB",
-          "points": 0,
+          "points": 6.7,
           "started": false
         },
         {
           "player_id": "8207",
           "name": "Tyler Goodson",
           "position": "RB",
-          "points": 0,
+          "points": 3.1,
           "started": false
         },
         {
           "player_id": "9221",
           "name": "Jahmyr Gibbs",
           "position": "RB",
-          "points": 32.7,
+          "points": 24.4,
           "started": true
         },
         {
           "player_id": "9487",
           "name": "Parker Washington",
           "position": "WR",
-          "points": 5.8,
+          "points": 0.9,
           "started": true
         },
         {
           "player_id": "BUF",
           "name": "Buffalo Bills",
           "position": "DEF",
-          "points": 3.0,
+          "points": 5.0,
           "started": false
         },
         {
           "player_id": "SEA",
           "name": "Seattle Seahawks",
           "position": "DEF",
-          "points": 9.0,
+          "points": 11.0,
           "started": true
         }
       ],
       "top_scorer_on_roster": {
-        "player_id": "8183",
-        "name": "Brock Purdy",
+        "player_id": "6770",
+        "name": "Joe Burrow",
         "position": "QB",
-        "points": 37.85,
-        "started": false
+        "points": 34.65,
+        "started": true
       },
       "bench_mistake": null,
       "bench_gap_starter_scored_zero": null,
-      "playoff_game": false
+      "playoff_game": true,
+      "playoff_round": "semifinals"
     },
     {
-      "points": 130.0,
+      "points": 100.25,
       "players": [
         "10222",
-        "11571",
         "12514",
         "13287",
         "1479",
@@ -621,7 +616,7 @@
       ],
       "roster_id": 3,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 5,
       "starters": [
         "4984",
         "4034",
@@ -634,46 +629,45 @@
         "PHI"
       ],
       "starters_points": [
-        48.5,
-        27.7,
-        16.8,
-        9.9,
-        3.1,
-        12.8,
+        38.05,
         7.2,
+        19.0,
+        7.4,
+        19.9,
+        3.7,
         0.0,
-        4.0
+        0.0,
+        5.0
       ],
       "players_points": {
         "10222": 0.0,
-        "11571": 0.0,
-        "12514": 3.1,
-        "13287": 0.0,
-        "1479": 2.3,
-        "4034": 27.7,
-        "4217": 12.8,
-        "4943": 24.95,
-        "4984": 48.5,
-        "5967": 16.8,
-        "7526": 9.9,
-        "8134": 23.5,
+        "12514": 19.9,
+        "13287": 12.3,
+        "1479": 11.4,
+        "4034": 7.2,
+        "4217": 3.7,
+        "4943": 15.95,
+        "4984": 38.05,
+        "5967": 19.0,
+        "7526": 7.4,
+        "8134": 20.8,
         "8142": 0.0,
         "9484": 0.0,
-        "9753": 7.2,
-        "NYG": 15.0,
-        "PHI": 4.0
+        "9753": 0.0,
+        "NYG": 10.0,
+        "PHI": 5.0
       },
       "team_name": "Broke Dak Mountain",
-      "opponent_team_name": null,
-      "opponent_points": null,
-      "result": null,
-      "margin": null,
+      "opponent_team_name": "Meredith\u2019s Fan Club",
+      "opponent_points": 66.2,
+      "margin": 34.05,
+      "result": "W",
       "bench_gap_not_decisive": {
         "benched_player": "Khalil Shakir",
-        "benched_points": 23.5,
-        "started_instead": "Emeka Egbuka",
-        "started_points": 3.1,
-        "margin": 20.4
+        "benched_points": 20.8,
+        "started_instead": "Jaylen Waddle",
+        "started_points": 7.4,
+        "margin": 13.4
       },
       "players_resolved": [
         {
@@ -684,80 +678,73 @@
           "started": false
         },
         {
-          "player_id": "11571",
-          "name": "Isaiah Davis",
-          "position": "RB",
-          "points": 0,
-          "started": false
-        },
-        {
           "player_id": "12514",
           "name": "Emeka Egbuka",
           "position": "WR",
-          "points": 3.1,
+          "points": 19.9,
           "started": true
         },
         {
           "player_id": "13287",
           "name": "Jeremiyah Love",
           "position": "RB",
-          "points": 0,
+          "points": 12.3,
           "started": false
         },
         {
           "player_id": "1479",
           "name": "Keenan Allen",
           "position": "WR",
-          "points": 2.3,
+          "points": 11.4,
           "started": false
         },
         {
           "player_id": "4034",
           "name": "Christian McCaffrey",
           "position": "RB",
-          "points": 27.7,
+          "points": 7.2,
           "started": true
         },
         {
           "player_id": "4217",
           "name": "George Kittle",
           "position": "TE",
-          "points": 12.8,
+          "points": 3.7,
           "started": true
         },
         {
           "player_id": "4943",
           "name": "Sam Darnold",
           "position": "QB",
-          "points": 24.95,
+          "points": 15.95,
           "started": false
         },
         {
           "player_id": "4984",
           "name": "Josh Allen",
           "position": "QB",
-          "points": 48.5,
+          "points": 38.05,
           "started": true
         },
         {
           "player_id": "5967",
           "name": "Tony Pollard",
           "position": "RB",
-          "points": 16.8,
+          "points": 19.0,
           "started": true
         },
         {
           "player_id": "7526",
           "name": "Jaylen Waddle",
           "position": "WR",
-          "points": 9.9,
+          "points": 7.4,
           "started": true
         },
         {
           "player_id": "8134",
           "name": "Khalil Shakir",
           "position": "WR",
-          "points": 23.5,
+          "points": 20.8,
           "started": false
         },
         {
@@ -778,21 +765,21 @@
           "player_id": "9753",
           "name": "Zach Charbonnet",
           "position": "RB",
-          "points": 7.2,
+          "points": 0,
           "started": true
         },
         {
           "player_id": "NYG",
           "name": "New York Giants",
           "position": "DEF",
-          "points": 15.0,
+          "points": 10.0,
           "started": false
         },
         {
           "player_id": "PHI",
           "name": "Philadelphia Eagles",
           "position": "DEF",
-          "points": 4.0,
+          "points": 5.0,
           "started": true
         }
       ],
@@ -800,21 +787,21 @@
         "player_id": "4984",
         "name": "Josh Allen",
         "position": "QB",
-        "points": 48.5,
+        "points": 38.05,
         "started": true
       },
       "bench_mistake": null,
       "bench_gap_starter_scored_zero": {
         "benched_player": "Khalil Shakir",
-        "benched_points": 23.5,
-        "started_instead": "Tucker Kraft",
+        "benched_points": 20.8,
+        "started_instead": "Zach Charbonnet",
         "started_points": 0,
-        "margin": 23.5
+        "margin": 20.8
       },
       "playoff_game": false
     },
     {
-      "points": 101.75,
+      "points": 128.2,
       "players": [
         "10236",
         "11610",
@@ -837,61 +824,61 @@
       ],
       "roster_id": 4,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 4,
       "starters": [
         "4892",
-        "4866",
+        "12489",
         "12527",
-        "7525",
         "4983",
+        "7525",
         "10236",
         "9500",
-        "12489",
+        "9754",
         "CAR"
       ],
       "starters_points": [
-        7.55,
-        6.6,
-        21.5,
-        20.9,
-        28.3,
-        1.1,
-        1.1,
-        8.7,
-        6.0
+        19.2,
+        10.7,
+        23.7,
+        13.5,
+        5.9,
+        15.6,
+        5.2,
+        13.4,
+        21.0
       ],
       "players_points": {
-        "10236": 1.1,
+        "10236": 15.6,
         "11610": 0.0,
-        "12489": 8.7,
-        "12504": 0.3,
-        "12527": 21.5,
+        "12489": 10.7,
+        "12504": 0.0,
+        "12527": 23.7,
         "2133": 0.0,
         "2505": 0.0,
-        "4866": 6.6,
+        "4866": 0.0,
         "4881": 0.0,
-        "4892": 7.55,
-        "4983": 28.3,
-        "5022": 0.0,
+        "4892": 19.2,
+        "4983": 13.5,
+        "5022": 5.4,
         "5854": 0.0,
-        "6819": 0.4,
-        "7525": 20.9,
-        "9500": 1.1,
-        "9754": 9.2,
-        "CAR": 6.0
+        "6819": 0.9,
+        "7525": 5.9,
+        "9500": 5.2,
+        "9754": 13.4,
+        "CAR": 21.0
       },
       "team_name": "Waffle House is Closed",
-      "opponent_team_name": null,
-      "opponent_points": null,
-      "result": null,
-      "margin": null,
+      "opponent_team_name": "Long Live King Henry ",
+      "opponent_points": 91.15,
+      "margin": 37.05,
+      "result": "W",
       "bench_gap_not_decisive": null,
       "players_resolved": [
         {
           "player_id": "10236",
           "name": "Dalton Kincaid",
           "position": "TE",
-          "points": 1.1,
+          "points": 15.6,
           "started": true
         },
         {
@@ -905,21 +892,21 @@
           "player_id": "12489",
           "name": "RJ Harvey",
           "position": "RB",
-          "points": 8.7,
+          "points": 10.7,
           "started": true
         },
         {
           "player_id": "12504",
           "name": "Kaleb Johnson",
           "position": "RB",
-          "points": 0.3,
+          "points": 0,
           "started": false
         },
         {
           "player_id": "12527",
           "name": "Ashton Jeanty",
           "position": "RB",
-          "points": 21.5,
+          "points": 23.7,
           "started": true
         },
         {
@@ -940,8 +927,8 @@
           "player_id": "4866",
           "name": "Saquon Barkley",
           "position": "RB",
-          "points": 6.6,
-          "started": true
+          "points": 0,
+          "started": false
         },
         {
           "player_id": "4881",
@@ -954,21 +941,21 @@
           "player_id": "4892",
           "name": "Baker Mayfield",
           "position": "QB",
-          "points": 7.55,
+          "points": 19.2,
           "started": true
         },
         {
           "player_id": "4983",
           "name": "DJ Moore",
           "position": "WR",
-          "points": 28.3,
+          "points": 13.5,
           "started": true
         },
         {
           "player_id": "5022",
           "name": "Dallas Goedert",
           "position": "TE",
-          "points": 0,
+          "points": 5.4,
           "started": false
         },
         {
@@ -982,43 +969,43 @@
           "player_id": "6819",
           "name": "Michael Pittman",
           "position": "WR",
-          "points": 0.4,
+          "points": 0.9,
           "started": false
         },
         {
           "player_id": "7525",
           "name": "DeVonta Smith",
           "position": "WR",
-          "points": 20.9,
+          "points": 5.9,
           "started": true
         },
         {
           "player_id": "9500",
           "name": "Josh Downs",
           "position": "WR",
-          "points": 1.1,
+          "points": 5.2,
           "started": true
         },
         {
           "player_id": "9754",
           "name": "Quentin Johnston",
           "position": "WR",
-          "points": 9.2,
-          "started": false
+          "points": 13.4,
+          "started": true
         },
         {
           "player_id": "CAR",
           "name": "Carolina Panthers",
           "position": "DEF",
-          "points": 6.0,
+          "points": 21.0,
           "started": true
         }
       ],
       "top_scorer_on_roster": {
-        "player_id": "4983",
-        "name": "DJ Moore",
-        "position": "WR",
-        "points": 28.3,
+        "player_id": "12527",
+        "name": "Ashton Jeanty",
+        "position": "RB",
+        "points": 23.7,
         "started": true
       },
       "bench_mistake": null,
@@ -1026,7 +1013,7 @@
       "playoff_game": false
     },
     {
-      "points": 138.5,
+      "points": 74.85,
       "players": [
         "11435",
         "11557",
@@ -1046,7 +1033,7 @@
       ],
       "roster_id": 5,
       "custom_points": null,
-      "matchup_id": 4,
+      "matchup_id": 6,
       "starters": [
         "13269",
         "7543",
@@ -1056,154 +1043,160 @@
         "12506",
         "7569",
         "12534",
-        "JAX"
+        "CIN"
       ],
       "starters_points": [
-        40.2,
-        13.9,
-        3.9,
-        7.4,
-        23.6,
-        14.9,
+        13.65,
         6.2,
-        13.4,
-        15.0
+        3.6,
+        8.4,
+        12.5,
+        8.4,
+        2.8,
+        7.3,
+        12.0
       ],
       "players_points": {
-        "11435": 10.1,
-        "11557": 31.15,
-        "12506": 14.9,
-        "12534": 13.4,
-        "12718": 14.9,
-        "13269": 40.2,
-        "4663": 2.5,
-        "7543": 13.9,
-        "7564": 23.6,
-        "7569": 6.2,
-        "8228": 3.9,
-        "9482": 2.8,
-        "9997": 7.4,
-        "CIN": -5.0,
-        "JAX": 15.0
+        "11435": 12.9,
+        "11557": 0.0,
+        "12506": 8.4,
+        "12534": 7.3,
+        "12718": 10.3,
+        "13269": 13.65,
+        "4663": 3.0,
+        "7543": 6.2,
+        "7564": 12.5,
+        "7569": 2.8,
+        "8228": 3.6,
+        "9482": 0.0,
+        "9997": 8.4,
+        "CIN": 12.0,
+        "JAX": 7.0
       },
       "team_name": "Silverbacks",
-      "opponent_team_name": "Long Live King Henry ",
-      "opponent_points": 96.35,
-      "margin": 42.15,
-      "result": "W",
-      "bench_gap_not_decisive": null,
+      "opponent_team_name": "demon44",
+      "opponent_points": 101.95,
+      "margin": -27.1,
+      "result": "L",
+      "bench_gap_not_decisive": {
+        "benched_player": "Emanuel Wilson",
+        "benched_points": 12.9,
+        "started_instead": "Nico Collins",
+        "started_points": 2.8,
+        "margin": 10.1
+      },
       "players_resolved": [
         {
           "player_id": "11435",
           "name": "Emanuel Wilson",
           "position": "RB",
-          "points": 10.1,
+          "points": 12.9,
           "started": false
         },
         {
           "player_id": "11557",
           "name": "Joe Milton",
           "position": "QB",
-          "points": 31.15,
+          "points": 0,
           "started": false
         },
         {
           "player_id": "12506",
           "name": "Harold Fannin",
           "position": "TE",
-          "points": 14.9,
+          "points": 8.4,
           "started": true
         },
         {
           "player_id": "12534",
           "name": "Kyle Monangai",
           "position": "RB",
-          "points": 13.4,
+          "points": 7.3,
           "started": true
         },
         {
           "player_id": "12718",
           "name": "Konata Mumpfield",
           "position": "WR",
-          "points": 14.9,
+          "points": 10.3,
           "started": false
         },
         {
           "player_id": "13269",
           "name": "Fernando Mendoza",
           "position": "QB",
-          "points": 40.2,
+          "points": 13.65,
           "started": true
         },
         {
           "player_id": "4663",
           "name": "Austin Ekeler",
           "position": "RB",
-          "points": 2.5,
+          "points": 3.0,
           "started": false
         },
         {
           "player_id": "7543",
           "name": "Travis Etienne",
           "position": "RB",
-          "points": 13.9,
+          "points": 6.2,
           "started": true
         },
         {
           "player_id": "7564",
           "name": "Ja'Marr Chase",
           "position": "WR",
-          "points": 23.6,
+          "points": 12.5,
           "started": true
         },
         {
           "player_id": "7569",
           "name": "Nico Collins",
           "position": "WR",
-          "points": 6.2,
+          "points": 2.8,
           "started": true
         },
         {
           "player_id": "8228",
           "name": "Jaylen Warren",
           "position": "RB",
-          "points": 3.9,
+          "points": 3.6,
           "started": true
         },
         {
           "player_id": "9482",
           "name": "Michael Mayer",
           "position": "TE",
-          "points": 2.8,
+          "points": 0,
           "started": false
         },
         {
           "player_id": "9997",
           "name": "Zay Flowers",
           "position": "WR",
-          "points": 7.4,
+          "points": 8.4,
           "started": true
         },
         {
           "player_id": "CIN",
           "name": "Cincinnati Bengals",
           "position": "DEF",
-          "points": -5.0,
-          "started": false
+          "points": 12.0,
+          "started": true
         },
         {
           "player_id": "JAX",
           "name": "Jacksonville Jaguars",
           "position": "DEF",
-          "points": 15.0,
-          "started": true
+          "points": 7.0,
+          "started": false
         }
       ],
       "top_scorer_on_roster": {
         "player_id": "13269",
         "name": "Fernando Mendoza",
         "position": "QB",
-        "points": 40.2,
+        "points": 13.65,
         "started": true
       },
       "bench_mistake": null,
@@ -1211,7 +1204,7 @@
       "playoff_game": false
     },
     {
-      "points": 96.35,
+      "points": 91.15,
       "players": [
         "10229",
         "10232",
@@ -1246,47 +1239,53 @@
         "MIN"
       ],
       "starters_points": [
-        8.25,
+        18.75,
+        0.4,
+        6.7,
         12.9,
-        17.2,
-        4.9,
-        1.7,
-        8.5,
-        19.7,
-        19.2,
-        4.0
+        16.6,
+        18.8,
+        3.3,
+        3.7,
+        10.0
       ],
       "players_points": {
-        "10229": 1.7,
+        "10229": 16.6,
         "10232": 0.0,
-        "12481": 19.7,
-        "12518": 8.5,
-        "12519": 19.2,
-        "13285": 1.0,
-        "13345": 17.2,
-        "13346": 2.1,
-        "13394": 3.5,
+        "12481": 3.3,
+        "12518": 18.8,
+        "12519": 3.7,
+        "13285": 1.4,
+        "13345": 6.7,
+        "13346": 17.4,
+        "13394": 0.0,
         "13417": 0.0,
-        "2359": 0.0,
-        "3163": 8.25,
-        "3198": 12.9,
-        "3271": 0.9,
-        "7547": 4.9,
-        "9480": 3.0,
-        "MIN": 4.0
+        "2359": 8.2,
+        "3163": 18.75,
+        "3198": 0.4,
+        "3271": 3.4,
+        "7547": 12.9,
+        "9480": 6.0,
+        "MIN": 10.0
       },
       "team_name": "Long Live King Henry ",
-      "opponent_team_name": "Silverbacks",
-      "opponent_points": 138.5,
-      "margin": -42.15,
+      "opponent_team_name": "Waffle House is Closed",
+      "opponent_points": 128.2,
+      "margin": -37.05,
       "result": "L",
-      "bench_gap_not_decisive": null,
+      "bench_gap_not_decisive": {
+        "benched_player": "Denzel Boston",
+        "benched_points": 17.4,
+        "started_instead": "Cam Skattebo",
+        "started_points": 3.3,
+        "margin": 14.1
+      },
       "players_resolved": [
         {
           "player_id": "10229",
           "name": "Rashee Rice",
           "position": "WR",
-          "points": 1.7,
+          "points": 16.6,
           "started": true
         },
         {
@@ -1300,49 +1299,49 @@
           "player_id": "12481",
           "name": "Cam Skattebo",
           "position": "RB",
-          "points": 19.7,
+          "points": 3.3,
           "started": true
         },
         {
           "player_id": "12518",
           "name": "Tyler Warren",
           "position": "TE",
-          "points": 8.5,
+          "points": 18.8,
           "started": true
         },
         {
           "player_id": "12519",
           "name": "Luther Burden",
           "position": "WR",
-          "points": 19.2,
+          "points": 3.7,
           "started": true
         },
         {
           "player_id": "13285",
           "name": "Malachi Fields",
           "position": "WR",
-          "points": 1.0,
+          "points": 1.4,
           "started": false
         },
         {
           "player_id": "13345",
           "name": "Jonah Coleman",
           "position": "RB",
-          "points": 17.2,
+          "points": 6.7,
           "started": true
         },
         {
           "player_id": "13346",
           "name": "Denzel Boston",
           "position": "WR",
-          "points": 2.1,
+          "points": 17.4,
           "started": false
         },
         {
           "player_id": "13394",
           "name": "Josh Cameron",
           "position": "WR",
-          "points": 3.5,
+          "points": 0,
           "started": false
         },
         {
@@ -1356,57 +1355,57 @@
           "player_id": "2359",
           "name": "Ameer Abdullah",
           "position": "RB",
-          "points": 0,
+          "points": 8.2,
           "started": false
         },
         {
           "player_id": "3163",
           "name": "Jared Goff",
           "position": "QB",
-          "points": 8.25,
+          "points": 18.75,
           "started": true
         },
         {
           "player_id": "3198",
           "name": "Derrick Henry",
           "position": "RB",
-          "points": 12.9,
+          "points": 0.4,
           "started": true
         },
         {
           "player_id": "3271",
           "name": "Tyler Higbee",
           "position": "TE",
-          "points": 0.9,
+          "points": 3.4,
           "started": false
         },
         {
           "player_id": "7547",
           "name": "Amon-Ra St. Brown",
           "position": "WR",
-          "points": 4.9,
+          "points": 12.9,
           "started": true
         },
         {
           "player_id": "9480",
           "name": "Brenton Strange",
           "position": "TE",
-          "points": 3.0,
+          "points": 6.0,
           "started": false
         },
         {
           "player_id": "MIN",
           "name": "Minnesota Vikings",
           "position": "DEF",
-          "points": 4.0,
+          "points": 10.0,
           "started": true
         }
       ],
       "top_scorer_on_roster": {
-        "player_id": "12481",
-        "name": "Cam Skattebo",
-        "position": "RB",
-        "points": 19.7,
+        "player_id": "12518",
+        "name": "Tyler Warren",
+        "position": "TE",
+        "points": 18.8,
         "started": true
       },
       "bench_mistake": null,
@@ -1414,7 +1413,7 @@
       "playoff_game": false
     },
     {
-      "points": 53.75,
+      "points": 66.2,
       "players": [
         "10218",
         "10859",
@@ -1449,88 +1448,88 @@
         "CHI"
       ],
       "starters_points": [
-        16.25,
-        5.4,
-        6.6,
-        9.7,
-        4.4,
-        3.8,
-        1.9,
-        1.7,
-        4.0
+        21.2,
+        7.0,
+        9.8,
+        6.7,
+        2.0,
+        4.0,
+        4.3,
+        0.2,
+        11.0
       ],
       "players_points": {
-        "10218": 4.4,
-        "10859": 3.8,
-        "11576": 20.1,
-        "11624": 1.7,
-        "12507": 6.6,
-        "12517": 0.0,
+        "10218": 2.0,
+        "10859": 4.0,
+        "11576": 20.5,
+        "11624": 0.2,
+        "12507": 9.8,
+        "12517": 3.7,
         "12540": 0.0,
-        "13294": 8.4,
-        "13337": 1.9,
-        "4039": 14.6,
-        "4046": 7.55,
-        "5846": 9.7,
-        "8136": 4.4,
-        "8155": 5.4,
+        "13294": 5.4,
+        "13337": 4.3,
+        "4039": 1.7,
+        "4046": 22.8,
+        "5846": 6.7,
+        "8136": 2.7,
+        "8155": 7.0,
         "9493": 0.0,
-        "9758": 16.25,
-        "CHI": 4.0
+        "9758": 21.2,
+        "CHI": 11.0
       },
       "team_name": "Meredith\u2019s Fan Club",
-      "opponent_team_name": "demon44",
-      "opponent_points": 95.3,
-      "margin": -41.55,
+      "opponent_team_name": "Broke Dak Mountain",
+      "opponent_points": 100.25,
+      "margin": -34.05,
       "result": "L",
       "bench_gap_not_decisive": {
         "benched_player": "Braelon Allen",
-        "benched_points": 20.1,
+        "benched_points": 20.5,
         "started_instead": "Xavier Worthy",
-        "started_points": 1.7,
-        "margin": 18.4
+        "started_points": 0.2,
+        "margin": 20.3
       },
       "players_resolved": [
         {
           "player_id": "10218",
           "name": "Xavier Hutchinson",
           "position": "WR",
-          "points": 4.4,
+          "points": 2.0,
           "started": true
         },
         {
           "player_id": "10859",
           "name": "Sam LaPorta",
           "position": "TE",
-          "points": 3.8,
+          "points": 4.0,
           "started": true
         },
         {
           "player_id": "11576",
           "name": "Braelon Allen",
           "position": "RB",
-          "points": 20.1,
+          "points": 20.5,
           "started": false
         },
         {
           "player_id": "11624",
           "name": "Xavier Worthy",
           "position": "WR",
-          "points": 1.7,
+          "points": 0.2,
           "started": true
         },
         {
           "player_id": "12507",
           "name": "Omarion Hampton",
           "position": "RB",
-          "points": 6.6,
+          "points": 9.8,
           "started": true
         },
         {
           "player_id": "12517",
           "name": "Colston Loveland",
           "position": "TE",
-          "points": 0,
+          "points": 3.7,
           "started": false
         },
         {
@@ -1544,49 +1543,49 @@
           "player_id": "13294",
           "name": "Makai Lemon",
           "position": "WR",
-          "points": 8.4,
+          "points": 5.4,
           "started": false
         },
         {
           "player_id": "13337",
           "name": "Emmett Johnson",
           "position": "RB",
-          "points": 1.9,
+          "points": 4.3,
           "started": true
         },
         {
           "player_id": "4039",
           "name": "Cooper Kupp",
           "position": "WR",
-          "points": 14.6,
+          "points": 1.7,
           "started": false
         },
         {
           "player_id": "4046",
           "name": "Patrick Mahomes",
           "position": "QB",
-          "points": 7.55,
+          "points": 22.8,
           "started": false
         },
         {
           "player_id": "5846",
           "name": "DK Metcalf",
           "position": "WR",
-          "points": 9.7,
+          "points": 6.7,
           "started": true
         },
         {
           "player_id": "8136",
           "name": "Rachaad White",
           "position": "RB",
-          "points": 4.4,
+          "points": 2.7,
           "started": false
         },
         {
           "player_id": "8155",
           "name": "Breece Hall",
           "position": "RB",
-          "points": 5.4,
+          "points": 7.0,
           "started": true
         },
         {
@@ -1600,22 +1599,22 @@
           "player_id": "9758",
           "name": "C.J. Stroud",
           "position": "QB",
-          "points": 16.25,
+          "points": 21.2,
           "started": true
         },
         {
           "player_id": "CHI",
           "name": "Chicago Bears",
           "position": "DEF",
-          "points": 4.0,
+          "points": 11.0,
           "started": true
         }
       ],
       "top_scorer_on_roster": {
-        "player_id": "11576",
-        "name": "Braelon Allen",
-        "position": "RB",
-        "points": 20.1,
+        "player_id": "4046",
+        "name": "Patrick Mahomes",
+        "position": "QB",
+        "points": 22.8,
         "started": false
       },
       "bench_mistake": null,
@@ -1623,7 +1622,7 @@
       "playoff_game": false
     },
     {
-      "points": 120.6,
+      "points": 105.6,
       "players": [
         "11637",
         "12472",
@@ -1645,11 +1644,11 @@
       ],
       "roster_id": 8,
       "custom_points": null,
-      "matchup_id": 1,
+      "matchup_id": 3,
       "starters": [
         "9228",
-        "12533",
         "6790",
+        "4199",
         "13279",
         "6786",
         "5844",
@@ -1658,39 +1657,39 @@
         "TB"
       ],
       "starters_points": [
-        47.9,
-        1.4,
-        15.5,
-        3.6,
-        3.1,
-        13.2,
-        12.2,
-        16.7,
-        7.0
+        18.0,
+        23.0,
+        11.0,
+        0.0,
+        9.2,
+        6.4,
+        0.9,
+        23.1,
+        14.0
       ],
       "players_points": {
-        "11637": 10.8,
-        "12472": 12.2,
-        "12495": 0.0,
-        "12533": 1.4,
-        "13279": 3.6,
-        "3294": 32.85,
-        "4199": 7.3,
-        "5844": 13.2,
-        "6786": 3.1,
-        "6790": 15.5,
-        "7694": 15.0,
+        "11637": 1.7,
+        "12472": 0.9,
+        "12495": 15.3,
+        "12533": 21.7,
+        "13279": 0.0,
+        "3294": 33.75,
+        "4199": 11.0,
+        "5844": 6.4,
+        "6786": 9.2,
+        "6790": 23.0,
+        "7694": -0.1,
         "8126": 0.0,
-        "8146": 16.7,
-        "8148": 10.8,
+        "8146": 23.1,
+        "8148": 13.0,
         "9226": 0.0,
-        "9228": 47.9,
-        "TB": 7.0
+        "9228": 18.0,
+        "TB": 14.0
       },
       "team_name": "Dak to the Future",
-      "opponent_team_name": "Screaming Eagles",
-      "opponent_points": 135.25,
-      "margin": -14.65,
+      "opponent_team_name": "Pukachu Chews You",
+      "opponent_points": 120.5,
+      "margin": -14.9,
       "result": "L",
       "bench_gap_not_decisive": null,
       "players_resolved": [
@@ -1698,77 +1697,77 @@
           "player_id": "11637",
           "name": "Keon Coleman",
           "position": "WR",
-          "points": 10.8,
+          "points": 1.7,
           "started": false
         },
         {
           "player_id": "12472",
           "name": "Raheim Sanders",
           "position": "RB",
-          "points": 12.2,
+          "points": 0.9,
           "started": true
         },
         {
           "player_id": "12495",
           "name": "Ollie Gordon",
           "position": "RB",
-          "points": 0,
+          "points": 15.3,
           "started": false
         },
         {
           "player_id": "12533",
           "name": "Jacory Croskey-Merritt",
           "position": "RB",
-          "points": 1.4,
-          "started": true
+          "points": 21.7,
+          "started": false
         },
         {
           "player_id": "13279",
           "name": "Carnell Tate",
           "position": "WR",
-          "points": 3.6,
+          "points": 0,
           "started": true
         },
         {
           "player_id": "3294",
           "name": "Dak Prescott",
           "position": "QB",
-          "points": 32.85,
+          "points": 33.75,
           "started": false
         },
         {
           "player_id": "4199",
           "name": "Aaron Jones",
           "position": "RB",
-          "points": 7.3,
-          "started": false
+          "points": 11.0,
+          "started": true
         },
         {
           "player_id": "5844",
           "name": "T.J. Hockenson",
           "position": "TE",
-          "points": 13.2,
+          "points": 6.4,
           "started": true
         },
         {
           "player_id": "6786",
           "name": "CeeDee Lamb",
           "position": "WR",
-          "points": 3.1,
+          "points": 9.2,
           "started": true
         },
         {
           "player_id": "6790",
           "name": "D'Andre Swift",
           "position": "RB",
-          "points": 15.5,
+          "points": 23.0,
           "started": true
         },
         {
           "player_id": "7694",
           "name": "Tommy Tremble",
           "position": "TE",
-          "points": 15.0,
+          "points": -0.1,
           "started": false
         },
         {
@@ -1782,14 +1781,14 @@
           "player_id": "8146",
           "name": "Garrett Wilson",
           "position": "WR",
-          "points": 16.7,
+          "points": 23.1,
           "started": true
         },
         {
           "player_id": "8148",
           "name": "Jameson Williams",
           "position": "WR",
-          "points": 10.8,
+          "points": 13.0,
           "started": false
         },
         {
@@ -1803,48 +1802,59 @@
           "player_id": "9228",
           "name": "Bryce Young",
           "position": "QB",
-          "points": 47.9,
+          "points": 18.0,
           "started": true
         },
         {
           "player_id": "TB",
           "name": "Tampa Bay Buccaneers",
           "position": "DEF",
-          "points": 7.0,
+          "points": 14.0,
           "started": true
         }
       ],
       "top_scorer_on_roster": {
-        "player_id": "9228",
-        "name": "Bryce Young",
+        "player_id": "3294",
+        "name": "Dak Prescott",
         "position": "QB",
-        "points": 47.9,
-        "started": true
+        "points": 33.75,
+        "started": false
       },
-      "bench_mistake": null,
-      "bench_gap_starter_scored_zero": null,
-      "playoff_game": true,
-      "playoff_round": "first round"
+      "bench_mistake": {
+        "benched_player": "Jacory Croskey-Merritt",
+        "benched_points": 21.7,
+        "started_instead": "Raheim Sanders",
+        "started_points": 0.9,
+        "margin": 20.8
+      },
+      "bench_gap_starter_scored_zero": {
+        "benched_player": "Jameson Williams",
+        "benched_points": 13.0,
+        "started_instead": "Carnell Tate",
+        "started_points": 0,
+        "margin": 13.0
+      },
+      "playoff_game": false
     },
     {
-      "points": 132.85,
+      "points": 101.5,
       "players": [
         "11560",
         "11620",
         "11646",
-        "13276",
+        "11655",
         "13298",
-        "13317",
+        "13670",
         "5995",
         "7021",
         "7567",
         "8131",
         "8144",
         "8151",
+        "8154",
         "9224",
-        "GB",
-        "HOU",
-        "PIT"
+        "9225",
+        "HOU"
       ],
       "roster_id": 9,
       "custom_points": null,
@@ -1852,104 +1862,110 @@
       "starters": [
         "11560",
         "8151",
-        "9224",
+        "8154",
         "11620",
         "8144",
         "8131",
-        "11646",
+        "13670",
         "13298",
-        "GB"
+        "HOU"
       ],
       "starters_points": [
-        39.95,
-        26.3,
-        10.1,
-        12.7,
-        20.9,
-        3.0,
-        3.3,
-        4.6,
+        11.6,
+        16.6,
+        4.2,
+        9.6,
+        16.4,
+        20.1,
+        7.0,
+        4.0,
         12.0
       ],
       "players_points": {
-        "11560": 39.95,
-        "11620": 12.7,
-        "11646": 3.3,
-        "13276": 1.9,
-        "13298": 4.6,
-        "13317": 2.4,
-        "5995": 10.0,
-        "7021": 5.3,
+        "11560": 11.6,
+        "11620": 9.6,
+        "11646": 13.3,
+        "11655": 5.8,
+        "13298": 4.0,
+        "13670": 7.0,
+        "5995": 17.8,
+        "7021": 3.6,
         "7567": 0.0,
-        "8131": 3.0,
-        "8144": 20.9,
-        "8151": 26.3,
-        "9224": 10.1,
-        "GB": 12.0,
-        "HOU": 8.0,
-        "PIT": 12.0
+        "8131": 20.1,
+        "8144": 16.4,
+        "8151": 16.6,
+        "8154": 4.2,
+        "9224": 0.0,
+        "9225": 13.7,
+        "HOU": 12.0
       },
       "team_name": "mikelanta",
-      "opponent_team_name": "Pukachu Chews You",
-      "opponent_points": 110.35,
-      "margin": 22.5,
-      "result": "W",
-      "bench_gap_not_decisive": null,
+      "opponent_team_name": "Bucky Around and Find Out",
+      "opponent_points": 128.35,
+      "margin": -26.85,
+      "result": "L",
+      "bench_gap_not_decisive": {
+        "benched_player": "Justice Hill",
+        "benched_points": 17.8,
+        "started_instead": "KC Concepcion",
+        "started_points": 4.0,
+        "margin": 13.8
+      },
       "players_resolved": [
         {
           "player_id": "11560",
           "name": "Caleb Williams",
           "position": "QB",
-          "points": 39.95,
+          "points": 11.6,
           "started": true
         },
         {
           "player_id": "11620",
           "name": "Rome Odunze",
           "position": "WR",
-          "points": 12.7,
+          "points": 9.6,
           "started": true
         },
         {
           "player_id": "11646",
           "name": "Jalen Coker",
           "position": "WR",
-          "points": 3.3,
-          "started": true
+          "points": 13.3,
+          "started": false
         },
         {
-          "player_id": "13276",
-          "name": "Omar Cooper",
-          "position": "WR",
-          "points": 1.9,
+          "player_id": "11655",
+          "name": "Tyrone Tracy",
+          "position": "RB",
+          "points": 5.8,
           "started": false
         },
         {
           "player_id": "13298",
           "name": "KC Concepcion",
           "position": "WR",
-          "points": 4.6,
+          "points": 4.0,
           "started": true
         },
         {
-          "player_id": "13317",
-          "name": "Ted Hurst",
+          "player_id": "13670",
+          "name": "Harrison Wallace",
           "position": "WR",
-          "points": 2.4,
-          "started": false
+          "points": 7.0,
+          "started": true
         },
         {
           "player_id": "5995",
           "name": "Justice Hill",
           "position": "RB",
-          "points": 10.0,
+          "points": 17.8,
           "started": false
         },
         {
           "player_id": "7021",
           "name": "Rico Dowdle",
           "position": "RB",
-          "points": 5.3,
+          "points": 3.6,
           "started": false
         },
         {
@@ -1963,66 +1979,66 @@
           "player_id": "8131",
           "name": "Isaiah Likely",
           "position": "TE",
-          "points": 3.0,
+          "points": 20.1,
           "started": true
         },
         {
           "player_id": "8144",
           "name": "Chris Olave",
           "position": "WR",
-          "points": 20.9,
+          "points": 16.4,
           "started": true
         },
         {
           "player_id": "8151",
           "name": "Kenneth Walker",
           "position": "RB",
-          "points": 26.3,
+          "points": 16.6,
+          "started": true
+        },
+        {
+          "player_id": "8154",
+          "name": "Brian Robinson",
+          "position": "RB",
+          "points": 4.2,
           "started": true
         },
         {
           "player_id": "9224",
           "name": "Chase Brown",
           "position": "RB",
-          "points": 10.1,
-          "started": true
+          "points": 0,
+          "started": false
         },
         {
-          "player_id": "GB",
-          "name": "Green Bay Packers",
-          "position": "DEF",
-          "points": 12.0,
-          "started": true
+          "player_id": "9225",
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "points": 13.7,
+          "started": false
         },
         {
           "player_id": "HOU",
           "name": "Houston Texans",
           "position": "DEF",
-          "points": 8.0,
-          "started": false
-        },
-        {
-          "player_id": "PIT",
-          "name": "Pittsburgh Steelers",
-          "position": "DEF",
           "points": 12.0,
-          "started": false
+          "started": true
         }
       ],
       "top_scorer_on_roster": {
-        "player_id": "11560",
-        "name": "Caleb Williams",
-        "position": "QB",
-        "points": 39.95,
+        "player_id": "8131",
+        "name": "Isaiah Likely",
+        "position": "TE",
+        "points": 20.1,
         "started": true
       },
       "bench_mistake": null,
       "bench_gap_starter_scored_zero": null,
       "playoff_game": true,
-      "playoff_round": "first round"
+      "playoff_round": "semifinals"
     },
     {
-      "points": 110.35,
+      "points": 120.5,
       "players": [
         "11563",
         "11604",
@@ -2043,93 +2059,93 @@
       ],
       "roster_id": 10,
       "custom_points": null,
-      "matchup_id": 2,
+      "matchup_id": 3,
       "starters": [
         "6804",
-        "8132",
-        "9509",
-        "12501",
-        "8112",
-        "11604",
         "9506",
+        "8408",
+        "12501",
         "11635",
+        "11604",
+        "8132",
+        "12512",
         "SF"
       ],
       "starters_points": [
-        36.45,
-        5.9,
-        10.0,
-        6.4,
-        0.0,
+        25.9,
+        21.4,
+        7.5,
         15.5,
-        23.3,
-        2.8,
-        10.0
+        7.7,
+        14.5,
+        15.5,
+        4.5,
+        8.0
       ],
       "players_points": {
-        "11563": 35.3,
-        "11604": 15.5,
-        "11628": 14.8,
-        "11635": 2.8,
-        "12474": 3.1,
+        "11563": 24.55,
+        "11604": 14.5,
+        "11628": 16.6,
+        "11635": 7.7,
+        "12474": 8.9,
         "12487": 0.0,
-        "12501": 6.4,
-        "12512": 0.0,
-        "12787": 6.2,
-        "6804": 36.45,
+        "12501": 15.5,
+        "12512": 4.5,
+        "12787": 0.5,
+        "6804": 25.9,
         "8112": 0.0,
-        "8132": 5.9,
-        "8408": 3.3,
-        "9506": 23.3,
-        "9509": 10.0,
-        "SF": 10.0
+        "8132": 15.5,
+        "8408": 7.5,
+        "9506": 21.4,
+        "9509": 0.0,
+        "SF": 8.0
       },
       "team_name": "Pukachu Chews You",
-      "opponent_team_name": "mikelanta",
-      "opponent_points": 132.85,
-      "margin": -22.5,
-      "result": "L",
+      "opponent_team_name": "Dak to the Future",
+      "opponent_points": 105.6,
+      "margin": 14.9,
+      "result": "W",
       "bench_gap_not_decisive": {
         "benched_player": "Marvin Harrison",
-        "benched_points": 14.8,
-        "started_instead": "Ladd McConkey",
-        "started_points": 2.8,
-        "margin": 12.0
+        "benched_points": 16.6,
+        "started_instead": "Quinshon Judkins",
+        "started_points": 4.5,
+        "margin": 12.1
       },
       "players_resolved": [
         {
           "player_id": "11563",
           "name": "Bo Nix",
           "position": "QB",
-          "points": 35.3,
+          "points": 24.55,
           "started": false
         },
         {
           "player_id": "11604",
           "name": "Brock Bowers",
           "position": "TE",
-          "points": 15.5,
+          "points": 14.5,
           "started": true
         },
         {
           "player_id": "11628",
           "name": "Marvin Harrison",
           "position": "WR",
-          "points": 14.8,
+          "points": 16.6,
           "started": false
         },
         {
           "player_id": "11635",
           "name": "Ladd McConkey",
           "position": "WR",
-          "points": 2.8,
+          "points": 7.7,
           "started": true
         },
         {
           "player_id": "12474",
           "name": "Woody Marks",
           "position": "RB",
-          "points": 3.1,
+          "points": 8.9,
           "started": false
         },
         {
@@ -2143,28 +2159,28 @@
           "player_id": "12501",
           "name": "Matthew Golden",
           "position": "WR",
-          "points": 6.4,
+          "points": 15.5,
           "started": true
         },
         {
           "player_id": "12512",
           "name": "Quinshon Judkins",
           "position": "RB",
-          "points": 0,
-          "started": false
+          "points": 4.5,
+          "started": true
         },
         {
           "player_id": "12787",
           "name": "Josh Williams",
           "position": "RB",
-          "points": 6.2,
+          "points": 0.5,
           "started": false
         },
         {
           "player_id": "6804",
           "name": "Jordan Love",
           "position": "QB",
-          "points": 36.45,
+          "points": 25.9,
           "started": true
         },
         {
@@ -2172,41 +2188,41 @@
           "name": "Drake London",
           "position": "WR",
           "points": 0,
-          "started": true
+          "started": false
         },
         {
           "player_id": "8132",
           "name": "Tyler Allgeier",
           "position": "RB",
-          "points": 5.9,
+          "points": 15.5,
           "started": true
         },
         {
           "player_id": "8408",
           "name": "Jordan Mason",
           "position": "RB",
-          "points": 3.3,
-          "started": false
+          "points": 7.5,
+          "started": true
         },
         {
           "player_id": "9506",
           "name": "Sean Tucker",
           "position": "RB",
-          "points": 23.3,
+          "points": 21.4,
           "started": true
         },
         {
           "player_id": "9509",
           "name": "Bijan Robinson",
           "position": "RB",
-          "points": 10.0,
-          "started": true
+          "points": 0,
+          "started": false
         },
         {
           "player_id": "SF",
           "name": "San Francisco 49ers",
           "position": "DEF",
-          "points": 10.0,
+          "points": 8.0,
           "started": true
         }
       ],
@@ -2214,22 +2230,15 @@
         "player_id": "6804",
         "name": "Jordan Love",
         "position": "QB",
-        "points": 36.45,
+        "points": 25.9,
         "started": true
       },
       "bench_mistake": null,
-      "bench_gap_starter_scored_zero": {
-        "benched_player": "Marvin Harrison",
-        "benched_points": 14.8,
-        "started_instead": "Drake London",
-        "started_points": 0,
-        "margin": 14.8
-      },
-      "playoff_game": true,
-      "playoff_round": "first round"
+      "bench_gap_starter_scored_zero": null,
+      "playoff_game": false
     },
     {
-      "points": 95.3,
+      "points": 101.95,
       "players": [
         "11586",
         "11632",
@@ -2251,88 +2260,88 @@
       ],
       "roster_id": 11,
       "custom_points": null,
-      "matchup_id": 5,
+      "matchup_id": 6,
       "starters": [
-        "12524",
+        "7523",
         "6813",
         "11586",
-        "11632",
-        "13296",
-        "8210",
         "2449",
+        "13296",
+        "7553",
+        "11632",
         "12490",
-        "KC"
+        "LAR"
       ],
       "starters_points": [
-        8.6,
-        7.1,
-        23.4,
-        19.4,
-        3.1,
-        1.4,
-        9.9,
-        14.4,
-        8.0
+        22.05,
+        14.0,
+        15.0,
+        1.2,
+        22.0,
+        5.1,
+        5.1,
+        12.5,
+        5.0
       ],
       "players_points": {
-        "11586": 23.4,
-        "11632": 19.4,
-        "12490": 14.4,
-        "12524": 8.6,
+        "11586": 15.0,
+        "11632": 5.1,
+        "12490": 12.5,
+        "12524": 20.0,
         "12529": 0.0,
-        "13296": 3.1,
-        "13301": 13.6,
-        "2449": 9.9,
+        "13296": 22.0,
+        "13301": 19.8,
+        "2449": 1.2,
         "5859": 0.0,
-        "6130": 0.0,
-        "6813": 7.1,
-        "7523": 0.0,
-        "7553": 15.7,
-        "8121": 4.2,
-        "8210": 1.4,
-        "KC": 8.0,
-        "LAR": 8.0
+        "6130": 1.0,
+        "6813": 14.0,
+        "7523": 22.05,
+        "7553": 5.1,
+        "8121": 1.2,
+        "8210": 3.6,
+        "KC": 16.0,
+        "LAR": 5.0
       },
       "team_name": "demon44",
-      "opponent_team_name": "Meredith\u2019s Fan Club",
-      "opponent_points": 53.75,
-      "margin": 41.55,
+      "opponent_team_name": "Silverbacks",
+      "opponent_points": 74.85,
+      "margin": 27.1,
       "result": "W",
       "bench_gap_not_decisive": {
-        "benched_player": "Kyle Pitts",
-        "benched_points": 15.7,
-        "started_instead": "Chig Okonkwo",
-        "started_points": 1.4,
-        "margin": 14.3
+        "benched_player": "Antonio Williams",
+        "benched_points": 19.8,
+        "started_instead": "Stefon Diggs",
+        "started_points": 1.2,
+        "margin": 18.6
       },
       "players_resolved": [
         {
           "player_id": "11586",
           "name": "Blake Corum",
           "position": "RB",
-          "points": 23.4,
+          "points": 15.0,
           "started": true
         },
         {
           "player_id": "11632",
           "name": "Malik Nabers",
           "position": "WR",
-          "points": 19.4,
+          "points": 5.1,
           "started": true
         },
         {
           "player_id": "12490",
           "name": "Bhayshul Tuten",
           "position": "RB",
-          "points": 14.4,
+          "points": 12.5,
           "started": true
         },
         {
           "player_id": "12524",
           "name": "Shedeur Sanders",
           "position": "QB",
-          "points": 8.6,
-          "started": true
+          "points": 20.0,
+          "started": false
         },
         {
           "player_id": "12529",
@@ -2345,21 +2354,21 @@
           "player_id": "13296",
           "name": "Caleb Douglas",
           "position": "WR",
-          "points": 3.1,
+          "points": 22.0,
           "started": true
         },
         {
           "player_id": "13301",
           "name": "Antonio Williams",
           "position": "WR",
-          "points": 13.6,
+          "points": 19.8,
           "started": false
         },
         {
           "player_id": "2449",
           "name": "Stefon Diggs",
           "position": "WR",
-          "points": 9.9,
+          "points": 1.2,
           "started": true
         },
         {
@@ -2373,64 +2382,64 @@
           "player_id": "6130",
           "name": "Devin Singletary",
           "position": "RB",
-          "points": 0,
+          "points": 1.0,
           "started": false
         },
         {
           "player_id": "6813",
           "name": "Jonathan Taylor",
           "position": "RB",
-          "points": 7.1,
+          "points": 14.0,
           "started": true
         },
         {
           "player_id": "7523",
           "name": "Trevor Lawrence",
           "position": "QB",
-          "points": 0,
-          "started": false
+          "points": 22.05,
+          "started": true
         },
         {
           "player_id": "7553",
           "name": "Kyle Pitts",
           "position": "TE",
-          "points": 15.7,
-          "started": false
+          "points": 5.1,
+          "started": true
         },
         {
           "player_id": "8121",
           "name": "Romeo Doubs",
           "position": "WR",
-          "points": 4.2,
+          "points": 1.2,
           "started": false
         },
         {
           "player_id": "8210",
           "name": "Chig Okonkwo",
           "position": "TE",
-          "points": 1.4,
-          "started": true
+          "points": 3.6,
+          "started": false
         },
         {
           "player_id": "KC",
           "name": "Kansas City Chiefs",
           "position": "DEF",
-          "points": 8.0,
-          "started": true
+          "points": 16.0,
+          "started": false
         },
         {
           "player_id": "LAR",
           "name": "Los Angeles Rams",
           "position": "DEF",
-          "points": 8.0,
-          "started": false
+          "points": 5.0,
+          "started": true
         }
       ],
       "top_scorer_on_roster": {
-        "player_id": "11586",
-        "name": "Blake Corum",
-        "position": "RB",
-        "points": 23.4,
+        "player_id": "7523",
+        "name": "Trevor Lawrence",
+        "position": "QB",
+        "points": 22.05,
         "started": true
       },
       "bench_mistake": null,
@@ -2438,9 +2447,8 @@
       "playoff_game": false
     },
     {
-      "points": 135.25,
+      "points": 90.4,
       "players": [
-        "11564",
         "11603",
         "12522",
         "12526",
@@ -2454,7 +2462,8 @@
         "8138",
         "8150",
         "8167",
-        "DEN"
+        "DEN",
+        "NO"
       ],
       "roster_id": 12,
       "custom_points": null,
@@ -2465,163 +2474,169 @@
         "8150",
         "8167",
         "12526",
-        "7600",
+        "5012",
         "5850",
         "5947",
         "DEN"
       ],
       "starters_points": [
-        27.25,
-        11.5,
-        13.4,
-        15.6,
-        35.6,
-        6.9,
-        18.0,
-        0.0,
-        7.0
+        11.75,
+        11.6,
+        7.6,
+        8.15,
+        16.7,
+        6.4,
+        4.6,
+        14.6,
+        9.0
       ],
       "players_points": {
-        "11564": 0.0,
-        "11603": 6.5,
-        "12522": 27.25,
-        "12526": 35.6,
-        "4147": 2.6,
-        "421": 22.8,
-        "5012": 3.8,
-        "5045": 3.1,
-        "5850": 18.0,
-        "5947": 0.0,
-        "7600": 6.9,
-        "8138": 11.5,
-        "8150": 13.4,
-        "8167": 15.6,
-        "DEN": 7.0
+        "11603": 9.8,
+        "12522": 11.75,
+        "12526": 16.7,
+        "4147": 32.1,
+        "421": 7.55,
+        "5012": 6.4,
+        "5045": 1.3,
+        "5850": 4.6,
+        "5947": 14.6,
+        "7600": 0.0,
+        "8138": 11.6,
+        "8150": 7.6,
+        "8167": 8.15,
+        "DEN": 9.0,
+        "NO": 15.0
       },
       "team_name": "Screaming Eagles",
-      "opponent_team_name": "Dak to the Future",
-      "opponent_points": 120.6,
-      "margin": 14.65,
-      "result": "W",
-      "bench_gap_not_decisive": null,
+      "opponent_team_name": "Joe Mama Angie Daddy",
+      "opponent_points": 127.85,
+      "margin": -37.45,
+      "result": "L",
+      "bench_gap_not_decisive": {
+        "benched_player": "Samaje Perine",
+        "benched_points": 32.1,
+        "started_instead": "Josh Jacobs",
+        "started_points": 4.6,
+        "margin": 27.5
+      },
       "players_resolved": [
-        {
-          "player_id": "11564",
-          "name": "Drake Maye",
-          "position": "QB",
-          "points": 0,
-          "started": false
-        },
         {
           "player_id": "11603",
           "name": "AJ Barner",
           "position": "TE",
-          "points": 6.5,
+          "points": 9.8,
           "started": false
         },
         {
           "player_id": "12522",
           "name": "Cam Ward",
           "position": "QB",
-          "points": 27.25,
+          "points": 11.75,
           "started": true
         },
         {
           "player_id": "12526",
           "name": "Tetairoa McMillan",
           "position": "WR",
-          "points": 35.6,
+          "points": 16.7,
           "started": true
         },
         {
           "player_id": "4147",
           "name": "Samaje Perine",
           "position": "RB",
-          "points": 2.6,
+          "points": 32.1,
           "started": false
         },
         {
           "player_id": "421",
           "name": "Matthew Stafford",
           "position": "QB",
-          "points": 22.8,
+          "points": 7.55,
           "started": false
         },
         {
           "player_id": "5012",
           "name": "Mark Andrews",
           "position": "TE",
-          "points": 3.8,
-          "started": false
+          "points": 6.4,
+          "started": true
         },
         {
           "player_id": "5045",
           "name": "Courtland Sutton",
           "position": "WR",
-          "points": 3.1,
+          "points": 1.3,
           "started": false
         },
         {
           "player_id": "5850",
           "name": "Josh Jacobs",
           "position": "RB",
-          "points": 18.0,
+          "points": 4.6,
           "started": true
         },
         {
           "player_id": "5947",
           "name": "Jakobi Meyers",
           "position": "WR",
-          "points": 0,
+          "points": 14.6,
           "started": true
         },
         {
           "player_id": "7600",
           "name": "Pat Freiermuth",
           "position": "TE",
-          "points": 6.9,
-          "started": true
+          "points": 0,
+          "started": false
         },
         {
           "player_id": "8138",
           "name": "James Cook",
           "position": "RB",
-          "points": 11.5,
+          "points": 11.6,
           "started": true
         },
         {
           "player_id": "8150",
           "name": "Kyren Williams",
           "position": "RB",
-          "points": 13.4,
+          "points": 7.6,
           "started": true
         },
         {
           "player_id": "8167",
           "name": "Christian Watson",
           "position": "WR",
-          "points": 15.6,
+          "points": 8.15,
           "started": true
         },
         {
           "player_id": "DEN",
           "name": "Denver Broncos",
           "position": "DEF",
-          "points": 7.0,
+          "points": 9.0,
           "started": true
+        },
+        {
+          "player_id": "NO",
+          "name": "New Orleans Saints",
+          "position": "DEF",
+          "points": 15.0,
+          "started": false
         }
       ],
       "top_scorer_on_roster": {
-        "player_id": "12526",
-        "name": "Tetairoa McMillan",
-        "position": "WR",
-        "points": 35.6,
-        "started": true
+        "player_id": "4147",
+        "name": "Samaje Perine",
+        "position": "RB",
+        "points": 32.1,
+        "started": false
       },
       "bench_mistake": null,
       "bench_gap_starter_scored_zero": null,
       "playoff_game": true,
-      "playoff_round": "first round"
+      "playoff_round": "semifinals"
     }
   ],
   "matchups_preview": [],
@@ -2629,10 +2644,10 @@
   "phase": "playoffs",
   "playoffs": {
     "phase": "playoffs",
-    "round_recapped": 1,
-    "round_recapped_label": "first round",
-    "next_round": 2,
-    "next_round_label": "semifinals",
+    "round_recapped": 2,
+    "round_recapped_label": "semifinals",
+    "next_round": 3,
+    "next_round_label": "championship",
     "bracket_note": "Six-team fixed bracket, no reseeding: 3 v 6 and 4 v 5 in round 1 (seeds 1 and 2 have byes); 1 plays the 4/5 winner and 2 plays the 3/6 winner in round 2; the winners meet in the championship.",
     "seeds": [
       {
@@ -2680,6 +2695,44 @@
     ],
     "games_recapped": [
       {
+        "round": 2,
+        "round_label": "semifinals",
+        "winner": {
+          "seed": 1,
+          "team_name": "Joe Mama Angie Daddy",
+          "record": "12-2",
+          "points": 127.85
+        },
+        "loser": {
+          "seed": 5,
+          "team_name": "Screaming Eagles",
+          "record": "8-6",
+          "points": 90.4
+        },
+        "margin": 37.45,
+        "tiebreak_used": false
+      },
+      {
+        "round": 2,
+        "round_label": "semifinals",
+        "winner": {
+          "seed": 2,
+          "team_name": "Bucky Around and Find Out",
+          "record": "10-4",
+          "points": 128.35
+        },
+        "loser": {
+          "seed": 6,
+          "team_name": "mikelanta",
+          "record": "5-9",
+          "points": 101.5
+        },
+        "margin": 26.85,
+        "tiebreak_used": false
+      }
+    ],
+    "earlier_rounds_results": [
+      {
         "round": 1,
         "round_label": "first round",
         "winner": {
@@ -2716,11 +2769,10 @@
         "tiebreak_used": false
       }
     ],
-    "earlier_rounds_results": [],
     "next_round_games": [
       {
-        "round": 2,
-        "round_label": "semifinals",
+        "round": 3,
+        "round_label": "championship",
         "teams": [
           {
             "seed": 1,
@@ -2728,32 +2780,14 @@
             "record": "12-2"
           },
           {
-            "seed": 5,
-            "team_name": "Screaming Eagles",
-            "record": "8-6"
-          }
-        ]
-      },
-      {
-        "round": 2,
-        "round_label": "semifinals",
-        "teams": [
-          {
             "seed": 2,
             "team_name": "Bucky Around and Find Out",
             "record": "10-4"
-          },
-          {
-            "seed": 6,
-            "team_name": "mikelanta",
-            "record": "5-9"
           }
         ]
       }
     ],
-    "later_rounds": [
-      "Championship: the two semifinal winners meet."
-    ],
+    "later_rounds": [],
     "alive_teams": [
       {
         "seed": 1,
@@ -2764,7 +2798,9 @@
         "seed": 2,
         "team_name": "Bucky Around and Find Out",
         "record": "10-4"
-      },
+      }
+    ],
+    "eliminated_this_round": [
       {
         "seed": 5,
         "team_name": "Screaming Eagles",
@@ -2774,18 +2810,6 @@
         "seed": 6,
         "team_name": "mikelanta",
         "record": "5-9"
-      }
-    ],
-    "eliminated_this_round": [
-      {
-        "seed": 3,
-        "team_name": "Pukachu Chews You",
-        "record": "8-6"
-      },
-      {
-        "seed": 4,
-        "team_name": "Dak to the Future",
-        "record": "8-6"
       }
     ],
     "eliminated_all": [
@@ -2798,6 +2822,16 @@
         "seed": 4,
         "team_name": "Dak to the Future",
         "record": "8-6"
+      },
+      {
+        "seed": 5,
+        "team_name": "Screaming Eagles",
+        "record": "8-6"
+      },
+      {
+        "seed": 6,
+        "team_name": "mikelanta",
+        "record": "5-9"
       }
     ],
     "champion": null,
@@ -2808,25 +2842,25 @@
     "player_id": "4984",
     "name": "Josh Allen",
     "position": "QB",
-    "points": 48.5,
+    "points": 38.05,
     "started": true,
     "team_name": "Broke Dak Mountain"
   },
   "game_highlights": {
     "closest_game": {
-      "winner": "Screaming Eagles",
-      "loser": "Dak to the Future",
-      "winner_points": 135.25,
-      "loser_points": 120.6,
-      "margin": 14.65,
+      "winner": "Bucky Around and Find Out",
+      "loser": "mikelanta",
+      "winner_points": 128.35,
+      "loser_points": 101.5,
+      "margin": 26.85,
       "is_tie": false
     },
     "biggest_blowout": {
-      "winner": "mikelanta",
-      "loser": "Pukachu Chews You",
-      "winner_points": 132.85,
-      "loser_points": 110.35,
-      "margin": 22.5,
+      "winner": "Joe Mama Angie Daddy",
+      "loser": "Screaming Eagles",
+      "winner_points": 127.85,
+      "loser_points": 90.4,
+      "margin": 37.45,
       "is_tie": false
     },
     "has_close_game": false,
@@ -2835,12 +2869,12 @@
   "bench_mistake_streaks": {
     "Joe Mama Angie Daddy": {
       "consecutive_weeks": 0,
-      "last_week_counted": 15,
+      "last_week_counted": 16,
       "last_mistake": null
     },
     "Broke Dak Mountain": {
       "consecutive_weeks": 0,
-      "last_week_counted": 15,
+      "last_week_counted": 16,
       "last_mistake": null
     },
     "Waffle House": {
@@ -2850,42 +2884,48 @@
     },
     "Silverbacks": {
       "consecutive_weeks": 0,
-      "last_week_counted": 15,
+      "last_week_counted": 16,
       "last_mistake": null
     },
     "Long Live King Henry ": {
       "consecutive_weeks": 0,
-      "last_week_counted": 15,
+      "last_week_counted": 16,
       "last_mistake": null
     },
     "Meredith\u2019s Fan Club": {
       "consecutive_weeks": 0,
-      "last_week_counted": 15,
+      "last_week_counted": 16,
       "last_mistake": null
     },
     "Dak to the Future": {
-      "consecutive_weeks": 0,
-      "last_week_counted": 15,
-      "last_mistake": null
+      "consecutive_weeks": 1,
+      "last_week_counted": 16,
+      "last_mistake": {
+        "benched_player": "Jacory Croskey-Merritt",
+        "benched_points": 21.7,
+        "started_instead": "Raheim Sanders",
+        "started_points": 0.9,
+        "margin": 20.8
+      }
     },
     "mikelanta": {
       "consecutive_weeks": 0,
-      "last_week_counted": 15,
+      "last_week_counted": 16,
       "last_mistake": null
     },
     "Pukachu Chews You": {
       "consecutive_weeks": 0,
-      "last_week_counted": 15,
+      "last_week_counted": 16,
       "last_mistake": null
     },
     "demon44": {
       "consecutive_weeks": 0,
-      "last_week_counted": 15,
+      "last_week_counted": 16,
       "last_mistake": null
     },
     "Screaming Eagles": {
       "consecutive_weeks": 0,
-      "last_week_counted": 15,
+      "last_week_counted": 16,
       "last_mistake": null
     },
     "Chuba Bucky Doo": {
@@ -2904,655 +2944,202 @@
       "type": "waiver",
       "team_name": "mikelanta",
       "roster_id": 9,
-      "player_added": "Justice Hill",
-      "player_added_id": "5995",
+      "player_added": "Brian Robinson",
+      "player_added_id": "8154",
       "position": "RB",
       "player_dropped": "Omar Cooper",
       "used_waiver_priority": true,
+      "waiver_priority_before_move": 10,
+      "priority_cost_description": "was already near the back of the priority order (#10 of 12) \u2014 burning it cost next to nothing",
+      "possible_handcuff_of": null,
+      "confirmed_homer_transaction": false,
+      "move_number_for_team": 1,
+      "team_total_moves": 7,
+      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Brian Robinson (RB), dropped Omar Cooper; 2) added Tyrone Tracy (RB), dropped Green Bay Packers; 3) added Harrison Wallace (WR), dropped Pittsburgh Steelers; 4) added Audric Estime (RB), dropped Ted Hurst; 5) added Tank Bigsby (RB), dropped Audric Estime; 6) added Audric Estime (RB), dropped Brian Robinson; 7) added Brian Robinson (RB), dropped Audric Estime.",
+      "dropped_player_was_added_earlier_this_week": false
+    },
+    {
+      "type": "waiver",
+      "team_name": "mikelanta",
+      "roster_id": 9,
+      "player_added": "Tyrone Tracy",
+      "player_added_id": "11655",
+      "position": "RB",
+      "player_dropped": "Green Bay Packers",
+      "used_waiver_priority": true,
+      "waiver_priority_before_move": 10,
+      "priority_cost_description": "was already near the back of the priority order (#10 of 12) \u2014 burning it cost next to nothing",
+      "possible_handcuff_of": null,
+      "confirmed_homer_transaction": false,
+      "move_number_for_team": 2,
+      "team_total_moves": 7,
+      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Brian Robinson (RB), dropped Omar Cooper; 2) added Tyrone Tracy (RB), dropped Green Bay Packers; 3) added Harrison Wallace (WR), dropped Pittsburgh Steelers; 4) added Audric Estime (RB), dropped Ted Hurst; 5) added Tank Bigsby (RB), dropped Audric Estime; 6) added Audric Estime (RB), dropped Brian Robinson; 7) added Brian Robinson (RB), dropped Audric Estime.",
+      "dropped_player_was_added_earlier_this_week": false
+    },
+    {
+      "type": "waiver",
+      "team_name": "mikelanta",
+      "roster_id": 9,
+      "player_added": "Harrison Wallace",
+      "player_added_id": "13670",
+      "position": "WR",
+      "player_dropped": "Pittsburgh Steelers",
+      "used_waiver_priority": true,
+      "waiver_priority_before_move": 10,
+      "priority_cost_description": "was already near the back of the priority order (#10 of 12) \u2014 burning it cost next to nothing",
+      "possible_handcuff_of": null,
+      "confirmed_homer_transaction": false,
+      "move_number_for_team": 3,
+      "team_total_moves": 7,
+      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Brian Robinson (RB), dropped Omar Cooper; 2) added Tyrone Tracy (RB), dropped Green Bay Packers; 3) added Harrison Wallace (WR), dropped Pittsburgh Steelers; 4) added Audric Estime (RB), dropped Ted Hurst; 5) added Tank Bigsby (RB), dropped Audric Estime; 6) added Audric Estime (RB), dropped Brian Robinson; 7) added Brian Robinson (RB), dropped Audric Estime.",
+      "dropped_player_was_added_earlier_this_week": false
+    },
+    {
+      "type": "waiver",
+      "team_name": "Joe Mama Angie Daddy",
+      "roster_id": 2,
+      "player_added": "Sione Vaki",
+      "player_added_id": "11729",
+      "position": "RB",
+      "player_dropped": "Isiah Pacheco",
+      "used_waiver_priority": true,
       "waiver_priority_before_move": 11,
       "priority_cost_description": "was already near the back of the priority order (#11 of 12) \u2014 burning it cost next to nothing",
-      "possible_handcuff_of": null,
+      "possible_handcuff_of": "Jahmyr Gibbs",
       "confirmed_homer_transaction": false,
       "move_number_for_team": 1,
-      "team_total_moves": 5,
-      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Justice Hill (RB), dropped Omar Cooper; 2) added Omar Cooper (WR), dropped Audric Estime; 3) added Adonai Mitchell (WR), dropped Will Shipley; 4) added Rico Dowdle (RB), dropped Mike Washington; 5) added Houston Texans (DEF), dropped Adonai Mitchell.",
-      "dropped_player_was_added_earlier_this_week": false
-    },
-    {
-      "type": "waiver",
-      "team_name": "Joe Mama Angie Daddy",
-      "roster_id": 2,
-      "player_added": "Kaelon Black",
-      "player_added_id": "13414",
-      "position": "RB",
-      "player_dropped": "Sione Vaki",
-      "used_waiver_priority": true,
-      "waiver_priority_before_move": 3,
-      "priority_cost_description": "spent a premium priority slot (was #3 of 12) \u2014 a real, costly bet",
-      "possible_handcuff_of": null,
-      "confirmed_homer_transaction": false,
-      "move_number_for_team": 1,
-      "team_total_moves": 2,
-      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Kaelon Black (RB), dropped Sione Vaki; 2) added Jonathon Brooks (RB), dropped Jordan Addison.",
-      "dropped_player_was_added_earlier_this_week": false
-    },
-    {
-      "type": "waiver",
-      "team_name": "Joe Mama Angie Daddy",
-      "roster_id": 2,
-      "player_added": "Jonathon Brooks",
-      "player_added_id": "11583",
-      "position": "RB",
-      "player_dropped": "Jordan Addison",
-      "used_waiver_priority": true,
-      "waiver_priority_before_move": 3,
-      "priority_cost_description": "spent a premium priority slot (was #3 of 12) \u2014 a real, costly bet",
-      "possible_handcuff_of": null,
-      "confirmed_homer_transaction": false,
-      "move_number_for_team": 2,
-      "team_total_moves": 2,
-      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Kaelon Black (RB), dropped Sione Vaki; 2) added Jonathon Brooks (RB), dropped Jordan Addison.",
-      "dropped_player_was_added_earlier_this_week": false
-    },
-    {
-      "type": "waiver",
-      "team_name": "Pukachu Chews You",
-      "roster_id": 10,
-      "player_added": "Sean Tucker",
-      "player_added_id": "9506",
-      "position": "RB",
-      "player_dropped": "Rico Dowdle",
-      "used_waiver_priority": true,
-      "waiver_priority_before_move": 9,
-      "priority_cost_description": "spent a mid-tier priority slot (#9 of 12)",
-      "possible_handcuff_of": "Josh Williams",
-      "confirmed_homer_transaction": false,
-      "move_number_for_team": 1,
-      "team_total_moves": 2,
-      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Sean Tucker (RB), dropped Rico Dowdle; 2) added Josh Williams (RB), dropped Tyrone Tracy.",
-      "dropped_player_was_added_earlier_this_week": false
-    },
-    {
-      "type": "waiver",
-      "team_name": "Pukachu Chews You",
-      "roster_id": 10,
-      "player_added": "Josh Williams",
-      "player_added_id": "12787",
-      "position": "RB",
-      "player_dropped": "Tyrone Tracy",
-      "used_waiver_priority": true,
-      "waiver_priority_before_move": 9,
-      "priority_cost_description": "spent a mid-tier priority slot (#9 of 12)",
-      "possible_handcuff_of": "Sean Tucker",
-      "confirmed_homer_transaction": false,
-      "move_number_for_team": 2,
-      "team_total_moves": 2,
-      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Sean Tucker (RB), dropped Rico Dowdle; 2) added Josh Williams (RB), dropped Tyrone Tracy.",
-      "dropped_player_was_added_earlier_this_week": false
-    },
-    {
-      "type": "waiver",
-      "team_name": "Bucky Around and Find Out",
-      "roster_id": 1,
-      "player_added": "Justin Herbert",
-      "player_added_id": "6797",
-      "position": "QB",
-      "player_dropped": "Detroit Lions",
-      "used_waiver_priority": true,
-      "waiver_priority_before_move": 6,
-      "priority_cost_description": "spent a mid-tier priority slot (#6 of 12)",
-      "possible_handcuff_of": null,
-      "confirmed_homer_transaction": false,
-      "move_number_for_team": 1,
-      "team_total_moves": 4,
-      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Justin Herbert (QB), dropped Detroit Lions; 2) added J.K. Dobbins (RB), dropped Cade Otton; 3) added Jawhar Jordan (RB); 4) added Jordan Addison (WR), dropped Chris Rodriguez.",
-      "dropped_player_was_added_earlier_this_week": false
-    },
-    {
-      "type": "free_agent",
-      "team_name": "Bucky Around and Find Out",
-      "roster_id": 1,
-      "player_added": "J.K. Dobbins",
-      "player_added_id": "6806",
-      "position": "RB",
-      "player_dropped": "Cade Otton",
-      "used_waiver_priority": false,
-      "waiver_priority_before_move": 6,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "possible_handcuff_of": null,
-      "confirmed_homer_transaction": false,
-      "move_number_for_team": 2,
-      "team_total_moves": 4,
-      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Justin Herbert (QB), dropped Detroit Lions; 2) added J.K. Dobbins (RB), dropped Cade Otton; 3) added Jawhar Jordan (RB); 4) added Jordan Addison (WR), dropped Chris Rodriguez.",
-      "dropped_player_was_added_earlier_this_week": false
-    },
-    {
-      "type": "free_agent",
-      "team_name": "Bucky Around and Find Out",
-      "roster_id": 1,
-      "player_added": "Jawhar Jordan",
-      "player_added_id": "11588",
-      "position": "RB",
-      "player_dropped": null,
-      "used_waiver_priority": false,
-      "waiver_priority_before_move": 6,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "possible_handcuff_of": "David Montgomery",
-      "confirmed_homer_transaction": false,
-      "move_number_for_team": 3,
-      "team_total_moves": 4,
-      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Justin Herbert (QB), dropped Detroit Lions; 2) added J.K. Dobbins (RB), dropped Cade Otton; 3) added Jawhar Jordan (RB); 4) added Jordan Addison (WR), dropped Chris Rodriguez.",
-      "dropped_player_was_added_earlier_this_week": false
-    },
-    {
-      "type": "free_agent",
-      "team_name": "Bucky Around and Find Out",
-      "roster_id": 1,
-      "player_added": "Jordan Addison",
-      "player_added_id": "9756",
-      "position": "WR",
-      "player_dropped": "Chris Rodriguez",
-      "used_waiver_priority": false,
-      "waiver_priority_before_move": 6,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "possible_handcuff_of": "Justin Jefferson",
-      "confirmed_homer_transaction": false,
-      "move_number_for_team": 4,
-      "team_total_moves": 4,
-      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Justin Herbert (QB), dropped Detroit Lions; 2) added J.K. Dobbins (RB), dropped Cade Otton; 3) added Jawhar Jordan (RB); 4) added Jordan Addison (WR), dropped Chris Rodriguez.",
+      "team_total_moves": 3,
+      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Sione Vaki (RB), dropped Isiah Pacheco; 2) added Elic Ayomanor (WR), dropped Jonathon Brooks; 3) added Audric Estime (RB), dropped Tyler Goodson.",
       "dropped_player_was_added_earlier_this_week": false
     },
     {
       "type": "free_agent",
       "team_name": "mikelanta",
       "roster_id": 9,
-      "player_added": "Omar Cooper",
-      "player_added_id": "13276",
-      "position": "WR",
-      "player_dropped": "Audric Estime",
-      "used_waiver_priority": false,
-      "waiver_priority_before_move": 11,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "possible_handcuff_of": null,
-      "confirmed_homer_transaction": false,
-      "move_number_for_team": 2,
-      "team_total_moves": 5,
-      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Justice Hill (RB), dropped Omar Cooper; 2) added Omar Cooper (WR), dropped Audric Estime; 3) added Adonai Mitchell (WR), dropped Will Shipley; 4) added Rico Dowdle (RB), dropped Mike Washington; 5) added Houston Texans (DEF), dropped Adonai Mitchell.",
-      "dropped_player_was_added_earlier_this_week": false
-    },
-    {
-      "type": "free_agent",
-      "team_name": "mikelanta",
-      "roster_id": 9,
-      "player_added": "Adonai Mitchell",
-      "player_added_id": "11625",
-      "position": "WR",
-      "player_dropped": "Will Shipley",
-      "used_waiver_priority": false,
-      "waiver_priority_before_move": 11,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "possible_handcuff_of": "Omar Cooper",
-      "confirmed_homer_transaction": false,
-      "move_number_for_team": 3,
-      "team_total_moves": 5,
-      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Justice Hill (RB), dropped Omar Cooper; 2) added Omar Cooper (WR), dropped Audric Estime; 3) added Adonai Mitchell (WR), dropped Will Shipley; 4) added Rico Dowdle (RB), dropped Mike Washington; 5) added Houston Texans (DEF), dropped Adonai Mitchell.",
-      "dropped_player_was_added_earlier_this_week": false
-    },
-    {
-      "type": "free_agent",
-      "team_name": "mikelanta",
-      "roster_id": 9,
-      "player_added": "Rico Dowdle",
-      "player_added_id": "7021",
+      "player_added": "Audric Estime",
+      "player_added_id": "11579",
       "position": "RB",
-      "player_dropped": "Mike Washington",
-      "used_waiver_priority": false,
-      "waiver_priority_before_move": 11,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "possible_handcuff_of": null,
-      "confirmed_homer_transaction": false,
-      "move_number_for_team": 4,
-      "team_total_moves": 5,
-      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Justice Hill (RB), dropped Omar Cooper; 2) added Omar Cooper (WR), dropped Audric Estime; 3) added Adonai Mitchell (WR), dropped Will Shipley; 4) added Rico Dowdle (RB), dropped Mike Washington; 5) added Houston Texans (DEF), dropped Adonai Mitchell.",
-      "dropped_player_was_added_earlier_this_week": false
-    },
-    {
-      "type": "free_agent",
-      "team_name": "mikelanta",
-      "roster_id": 9,
-      "player_added": "Houston Texans",
-      "player_added_id": "HOU",
-      "position": "DEF",
-      "player_dropped": "Adonai Mitchell",
-      "used_waiver_priority": false,
-      "waiver_priority_before_move": 11,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "possible_handcuff_of": null,
-      "confirmed_homer_transaction": false,
-      "move_number_for_team": 5,
-      "team_total_moves": 5,
-      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Justice Hill (RB), dropped Omar Cooper; 2) added Omar Cooper (WR), dropped Audric Estime; 3) added Adonai Mitchell (WR), dropped Will Shipley; 4) added Rico Dowdle (RB), dropped Mike Washington; 5) added Houston Texans (DEF), dropped Adonai Mitchell.",
-      "dropped_player_was_added_earlier_this_week": true
-    },
-    {
-      "type": "free_agent",
-      "team_name": "Dak to the Future",
-      "roster_id": 8,
-      "player_added": "Tommy Tremble",
-      "player_added_id": "7694",
-      "position": "TE",
-      "player_dropped": "Jordyn Tyson",
+      "player_dropped": "Ted Hurst",
       "used_waiver_priority": false,
       "waiver_priority_before_move": 10,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "possible_handcuff_of": null,
       "confirmed_homer_transaction": false,
+      "move_number_for_team": 4,
+      "team_total_moves": 7,
+      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Brian Robinson (RB), dropped Omar Cooper; 2) added Tyrone Tracy (RB), dropped Green Bay Packers; 3) added Harrison Wallace (WR), dropped Pittsburgh Steelers; 4) added Audric Estime (RB), dropped Ted Hurst; 5) added Tank Bigsby (RB), dropped Audric Estime; 6) added Audric Estime (RB), dropped Brian Robinson; 7) added Brian Robinson (RB), dropped Audric Estime.",
+      "dropped_player_was_added_earlier_this_week": false
+    },
+    {
+      "type": "free_agent",
+      "team_name": "Screaming Eagles",
+      "roster_id": 12,
+      "player_added": "New Orleans Saints",
+      "player_added_id": "NO",
+      "position": "DEF",
+      "player_dropped": "Drake Maye",
+      "used_waiver_priority": false,
+      "waiver_priority_before_move": 4,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "possible_handcuff_of": null,
+      "confirmed_homer_transaction": false,
       "move_number_for_team": 1,
       "team_total_moves": 1,
-      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Tommy Tremble (TE), dropped Jordyn Tyson.",
+      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added New Orleans Saints (DEF), dropped Drake Maye.",
+      "dropped_player_was_added_earlier_this_week": false
+    },
+    {
+      "type": "free_agent",
+      "team_name": "mikelanta",
+      "roster_id": 9,
+      "player_added": "Tank Bigsby",
+      "player_added_id": "9225",
+      "position": "RB",
+      "player_dropped": "Audric Estime",
+      "used_waiver_priority": false,
+      "waiver_priority_before_move": 10,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "possible_handcuff_of": null,
+      "confirmed_homer_transaction": false,
+      "move_number_for_team": 5,
+      "team_total_moves": 7,
+      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Brian Robinson (RB), dropped Omar Cooper; 2) added Tyrone Tracy (RB), dropped Green Bay Packers; 3) added Harrison Wallace (WR), dropped Pittsburgh Steelers; 4) added Audric Estime (RB), dropped Ted Hurst; 5) added Tank Bigsby (RB), dropped Audric Estime; 6) added Audric Estime (RB), dropped Brian Robinson; 7) added Brian Robinson (RB), dropped Audric Estime.",
+      "dropped_player_was_added_earlier_this_week": true
+    },
+    {
+      "type": "free_agent",
+      "team_name": "mikelanta",
+      "roster_id": 9,
+      "player_added": "Audric Estime",
+      "player_added_id": "11579",
+      "position": "RB",
+      "player_dropped": "Brian Robinson",
+      "used_waiver_priority": false,
+      "waiver_priority_before_move": 10,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "possible_handcuff_of": null,
+      "confirmed_homer_transaction": false,
+      "move_number_for_team": 6,
+      "team_total_moves": 7,
+      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Brian Robinson (RB), dropped Omar Cooper; 2) added Tyrone Tracy (RB), dropped Green Bay Packers; 3) added Harrison Wallace (WR), dropped Pittsburgh Steelers; 4) added Audric Estime (RB), dropped Ted Hurst; 5) added Tank Bigsby (RB), dropped Audric Estime; 6) added Audric Estime (RB), dropped Brian Robinson; 7) added Brian Robinson (RB), dropped Audric Estime.",
+      "dropped_player_was_added_earlier_this_week": true
+    },
+    {
+      "type": "free_agent",
+      "team_name": "mikelanta",
+      "roster_id": 9,
+      "player_added": "Brian Robinson",
+      "player_added_id": "8154",
+      "position": "RB",
+      "player_dropped": "Audric Estime",
+      "used_waiver_priority": false,
+      "waiver_priority_before_move": 10,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "possible_handcuff_of": null,
+      "confirmed_homer_transaction": false,
+      "move_number_for_team": 7,
+      "team_total_moves": 7,
+      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Brian Robinson (RB), dropped Omar Cooper; 2) added Tyrone Tracy (RB), dropped Green Bay Packers; 3) added Harrison Wallace (WR), dropped Pittsburgh Steelers; 4) added Audric Estime (RB), dropped Ted Hurst; 5) added Tank Bigsby (RB), dropped Audric Estime; 6) added Audric Estime (RB), dropped Brian Robinson; 7) added Brian Robinson (RB), dropped Audric Estime.",
+      "dropped_player_was_added_earlier_this_week": true
+    },
+    {
+      "type": "free_agent",
+      "team_name": "Joe Mama Angie Daddy",
+      "roster_id": 2,
+      "player_added": "Elic Ayomanor",
+      "player_added_id": "12499",
+      "position": "WR",
+      "player_dropped": "Jonathon Brooks",
+      "used_waiver_priority": false,
+      "waiver_priority_before_move": 11,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "possible_handcuff_of": null,
+      "confirmed_homer_transaction": false,
+      "move_number_for_team": 2,
+      "team_total_moves": 3,
+      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Sione Vaki (RB), dropped Isiah Pacheco; 2) added Elic Ayomanor (WR), dropped Jonathon Brooks; 3) added Audric Estime (RB), dropped Tyler Goodson.",
+      "dropped_player_was_added_earlier_this_week": false
+    },
+    {
+      "type": "waiver",
+      "team_name": "Joe Mama Angie Daddy",
+      "roster_id": 2,
+      "player_added": "Audric Estime",
+      "player_added_id": "11579",
+      "position": "RB",
+      "player_dropped": "Tyler Goodson",
+      "used_waiver_priority": true,
+      "waiver_priority_before_move": 11,
+      "priority_cost_description": "was already near the back of the priority order (#11 of 12) \u2014 burning it cost next to nothing",
+      "possible_handcuff_of": null,
+      "confirmed_homer_transaction": false,
+      "move_number_for_team": 3,
+      "team_total_moves": 3,
+      "team_move_sequence": "In chronological order (oldest first), this team's moves this week were: 1) added Sione Vaki (RB), dropped Isiah Pacheco; 2) added Elic Ayomanor (WR), dropped Jonathon Brooks; 3) added Audric Estime (RB), dropped Tyler Goodson.",
       "dropped_player_was_added_earlier_this_week": false
     }
   ],
   "transaction_tracking_all_active": [
-    {
-      "week_added": 11,
-      "roster_id": 9,
-      "team_name": "mikelanta",
-      "player_added": "Ryan Flournoy",
-      "player_added_id": "11783",
-      "used_waiver_priority": true,
-      "waiver_priority_at_add": 9,
-      "priority_cost_description": "spent a mid-tier priority slot (#9 of 12)",
-      "cumulative_points_since_add": 1.6,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 9,
-      "team_name": "mikelanta",
-      "player_added": "New York Jets",
-      "player_added_id": "NYJ",
-      "used_waiver_priority": true,
-      "waiver_priority_at_add": 9,
-      "priority_cost_description": "spent a mid-tier priority slot (#9 of 12)",
-      "cumulative_points_since_add": 16.0,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 11,
-      "team_name": "demon44",
-      "player_added": "Seth McGowan",
-      "player_added_id": "13424",
-      "used_waiver_priority": true,
-      "waiver_priority_at_add": 8,
-      "priority_cost_description": "spent a mid-tier priority slot (#8 of 12)",
-      "cumulative_points_since_add": 1.3,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 5,
-      "team_name": "Silverbacks",
-      "player_added": "Michael Mayer",
-      "player_added_id": "9482",
-      "used_waiver_priority": true,
-      "waiver_priority_at_add": 11,
-      "priority_cost_description": "was already near the back of the priority order (#11 of 12) \u2014 burning it cost next to nothing",
-      "cumulative_points_since_add": 24.7,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 1,
-      "team_name": "Non Regulators",
-      "player_added": "David Montgomery",
-      "player_added_id": "5892",
-      "used_waiver_priority": true,
-      "waiver_priority_at_add": 7,
-      "priority_cost_description": "spent a mid-tier priority slot (#7 of 12)",
-      "cumulative_points_since_add": 25.700000000000003,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 10,
-      "team_name": "Pukachu Chews You",
-      "player_added": "Bo Nix",
-      "player_added_id": "11563",
-      "used_waiver_priority": true,
-      "waiver_priority_at_add": 6,
-      "priority_cost_description": "spent a mid-tier priority slot (#6 of 12)",
-      "cumulative_points_since_add": 116.5,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 1,
-      "team_name": "Non Regulators",
-      "player_added": "Pat Bryant",
-      "player_added_id": "12492",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 7,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 76.19999999999999,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 10,
-      "team_name": "Pukachu Chews You",
-      "player_added": "Woody Marks",
-      "player_added_id": "12474",
-      "used_waiver_priority": true,
-      "waiver_priority_at_add": 6,
-      "priority_cost_description": "spent a mid-tier priority slot (#6 of 12)",
-      "cumulative_points_since_add": 23.8,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 1,
-      "team_name": "Non Regulators",
-      "player_added": "Detroit Lions",
-      "player_added_id": "DET",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 7,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 28.0,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 7,
-      "team_name": "Meredith\u2019s Fan Club",
-      "player_added": "Xavier Hutchinson",
-      "player_added_id": "10218",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 5,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 33.3,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 12,
-      "team_name": "Screaming Eagles",
-      "player_added": "Cam Ward",
-      "player_added_id": "12522",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 12,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 159.95000000000002,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 12,
-      "team_name": "Screaming Eagles",
-      "player_added": "Samaje Perine",
-      "player_added_id": "4147",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 12,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 30.000000000000004,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 2,
-      "team_name": "Joe Mama Angie Daddy",
-      "player_added": "Tyler Goodson",
-      "player_added_id": "8207",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 3,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 2,
-      "team_name": "Joe Mama Angie Daddy",
-      "player_added": "Kendre Miller",
-      "player_added_id": "9757",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 3,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 6,
-      "team_name": "Long Live King Henry ",
-      "player_added": "Elic Ayomanor",
-      "player_added_id": "12499",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 10,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 4.2,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 2,
-      "team_name": "Joe Mama Angie Daddy",
-      "player_added": "Jordan Addison",
-      "player_added_id": "9756",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 3,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 12.1,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 9,
-      "team_name": "mikelanta",
-      "player_added": "Mike Gesicki",
-      "player_added_id": "4993",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 9,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 10.2,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 9,
-      "team_name": "mikelanta",
-      "player_added": "Pittsburgh Steelers",
-      "player_added_id": "PIT",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 9,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 71.0,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 10,
-      "team_name": "Pukachu Chews You",
-      "player_added": "Makai Lemon",
-      "player_added_id": "13294",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 6,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 0.8,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 10,
-      "team_name": "Pukachu Chews You",
-      "player_added": "Justice Hill",
-      "player_added_id": "5995",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 6,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 16.6,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "week_added": 11,
-      "roster_id": 8,
-      "team_name": "Dak to the Future",
-      "player_added": "Israel Abanikanda",
-      "player_added_id": "9227",
-      "used_waiver_priority": false,
-      "waiver_priority_at_add": 4,
-      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 5,
-      "weeks_counted": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
     {
       "week_added": 12,
       "roster_id": 9,
@@ -3563,12 +3150,13 @@
       "waiver_priority_at_add": 11,
       "priority_cost_description": "was already near the back of the priority order (#11 of 12) \u2014 burning it cost next to nothing",
       "cumulative_points_since_add": 5.3,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3581,12 +3169,13 @@
       "waiver_priority_at_add": 12,
       "priority_cost_description": "was already near the back of the priority order (#12 of 12) \u2014 burning it cost next to nothing",
       "cumulative_points_since_add": 4.2,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3599,12 +3188,13 @@
       "waiver_priority_at_add": 11,
       "priority_cost_description": "was already near the back of the priority order (#11 of 12) \u2014 burning it cost next to nothing",
       "cumulative_points_since_add": 37.699999999999996,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3616,13 +3206,14 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 8,
       "priority_cost_description": "spent a mid-tier priority slot (#8 of 12)",
-      "cumulative_points_since_add": 35.5,
-      "weeks_tracked": 4,
+      "cumulative_points_since_add": 42.1,
+      "weeks_tracked": 5,
       "weeks_counted": [
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3634,13 +3225,14 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 12,
       "priority_cost_description": "was already near the back of the priority order (#12 of 12) \u2014 burning it cost next to nothing",
-      "cumulative_points_since_add": 50.0,
-      "weeks_tracked": 4,
+      "cumulative_points_since_add": 58.0,
+      "weeks_tracked": 5,
       "weeks_counted": [
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3653,12 +3245,13 @@
       "waiver_priority_at_add": 3,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.8,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3671,12 +3264,13 @@
       "waiver_priority_at_add": 11,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 16.0,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3688,13 +3282,14 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 10,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 69.35,
-      "weeks_tracked": 4,
+      "cumulative_points_since_add": 83.0,
+      "weeks_tracked": 5,
       "weeks_counted": [
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3707,12 +3302,13 @@
       "waiver_priority_at_add": 10,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 23.1,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3725,12 +3321,13 @@
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 1.6,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3743,12 +3340,13 @@
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 21.700000000000003,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3761,12 +3359,13 @@
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.6,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3779,12 +3378,13 @@
       "waiver_priority_at_add": 12,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 23.400000000000002,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3797,12 +3397,13 @@
       "waiver_priority_at_add": 9,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 1.2,
-      "weeks_tracked": 4,
+      "weeks_tracked": 5,
       "weeks_counted": [
         12,
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3814,12 +3415,13 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 9,
       "priority_cost_description": "spent a mid-tier priority slot (#9 of 12)",
-      "cumulative_points_since_add": 26.9,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 37.2,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3832,11 +3434,12 @@
       "waiver_priority_at_add": 6,
       "priority_cost_description": "spent a mid-tier priority slot (#6 of 12)",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3849,11 +3452,12 @@
       "waiver_priority_at_add": 11,
       "priority_cost_description": "was already near the back of the priority order (#11 of 12) \u2014 burning it cost next to nothing",
       "cumulative_points_since_add": 27.0,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3865,12 +3469,13 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 12,
       "priority_cost_description": "was already near the back of the priority order (#12 of 12) \u2014 burning it cost next to nothing",
-      "cumulative_points_since_add": 27.9,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 44.5,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3882,12 +3487,13 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 4.4,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 5.800000000000001,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3900,11 +3506,12 @@
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3917,11 +3524,12 @@
       "waiver_priority_at_add": 3,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 3.6,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3933,12 +3541,13 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 4,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 33.0,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 47.0,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3951,11 +3560,12 @@
       "waiver_priority_at_add": 8,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 7.0,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3968,11 +3578,12 @@
       "waiver_priority_at_add": 9,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 54.15,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -3984,12 +3595,13 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 9,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 19.0,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 31.0,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4001,12 +3613,13 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 5,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 24.0,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 25.7,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4018,12 +3631,13 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 8,
       "priority_cost_description": "spent a mid-tier priority slot (#8 of 12)",
-      "cumulative_points_since_add": 12.5,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 13.5,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4035,12 +3649,13 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 10.4,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 13.8,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4052,12 +3667,13 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 7.9,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 16.1,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4070,11 +3686,12 @@
       "waiver_priority_at_add": 11,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4087,11 +3704,12 @@
       "waiver_priority_at_add": 11,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 3.1,
-      "weeks_tracked": 3,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4103,12 +3721,13 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 9,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 28.0,
-      "weeks_tracked": 3,
+      "cumulative_points_since_add": 40.9,
+      "weeks_tracked": 4,
       "weeks_counted": [
         13,
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4120,11 +3739,12 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 4,
       "priority_cost_description": "spent a mid-tier priority slot (#4 of 12)",
-      "cumulative_points_since_add": 93.19999999999999,
-      "weeks_tracked": 2,
+      "cumulative_points_since_add": 111.19999999999999,
+      "weeks_tracked": 3,
       "weeks_counted": [
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4137,10 +3757,11 @@
       "waiver_priority_at_add": 10,
       "priority_cost_description": "was already near the back of the priority order (#10 of 12) \u2014 burning it cost next to nothing",
       "cumulative_points_since_add": 0.8,
-      "weeks_tracked": 2,
+      "weeks_tracked": 3,
       "weeks_counted": [
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4152,11 +3773,12 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 12,
       "priority_cost_description": "was already near the back of the priority order (#12 of 12) \u2014 burning it cost next to nothing",
-      "cumulative_points_since_add": 29.65,
-      "weeks_tracked": 2,
+      "cumulative_points_since_add": 49.65,
+      "weeks_tracked": 3,
       "weeks_counted": [
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4169,10 +3791,11 @@
       "waiver_priority_at_add": 3,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 8.2,
-      "weeks_tracked": 2,
+      "weeks_tracked": 3,
       "weeks_counted": [
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4185,10 +3808,11 @@
       "waiver_priority_at_add": 3,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 2,
+      "weeks_tracked": 3,
       "weeks_counted": [
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4200,11 +3824,12 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 3,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": -1.0,
-      "weeks_tracked": 2,
+      "cumulative_points_since_add": 4.0,
+      "weeks_tracked": 3,
       "weeks_counted": [
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4217,10 +3842,11 @@
       "waiver_priority_at_add": 3,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 2,
+      "weeks_tracked": 3,
       "weeks_counted": [
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4233,10 +3859,11 @@
       "waiver_priority_at_add": 7,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 18.0,
-      "weeks_tracked": 2,
+      "weeks_tracked": 3,
       "weeks_counted": [
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4249,10 +3876,11 @@
       "waiver_priority_at_add": 5,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 2,
+      "weeks_tracked": 3,
       "weeks_counted": [
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4264,11 +3892,12 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 5,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 15.100000000000001,
-      "weeks_tracked": 2,
+      "cumulative_points_since_add": 20.5,
+      "weeks_tracked": 3,
       "weeks_counted": [
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4280,11 +3909,12 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 4,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 36.9,
-      "weeks_tracked": 2,
+      "cumulative_points_since_add": 37.8,
+      "weeks_tracked": 3,
       "weeks_counted": [
         14,
-        15
+        15,
+        16
       ]
     },
     {
@@ -4296,10 +3926,11 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 11,
       "priority_cost_description": "was already near the back of the priority order (#11 of 12) \u2014 burning it cost next to nothing",
-      "cumulative_points_since_add": 10.0,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 27.8,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        15
+        15,
+        16
       ]
     },
     {
@@ -4311,10 +3942,11 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 3,
       "priority_cost_description": "spent a premium priority slot (was #3 of 12) \u2014 a real, costly bet",
-      "cumulative_points_since_add": 10.1,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 11.1,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        15
+        15,
+        16
       ]
     },
     {
@@ -4327,9 +3959,10 @@
       "waiver_priority_at_add": 3,
       "priority_cost_description": "spent a premium priority slot (was #3 of 12) \u2014 a real, costly bet",
       "cumulative_points_since_add": 4.5,
-      "weeks_tracked": 1,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        15
+        15,
+        16
       ]
     },
     {
@@ -4341,10 +3974,11 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 9,
       "priority_cost_description": "spent a mid-tier priority slot (#9 of 12)",
-      "cumulative_points_since_add": 23.3,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 44.7,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        15
+        15,
+        16
       ]
     },
     {
@@ -4356,10 +3990,11 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 9,
       "priority_cost_description": "spent a mid-tier priority slot (#9 of 12)",
-      "cumulative_points_since_add": 6.2,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 6.7,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        15
+        15,
+        16
       ]
     },
     {
@@ -4371,10 +4006,11 @@
       "used_waiver_priority": true,
       "waiver_priority_at_add": 6,
       "priority_cost_description": "spent a mid-tier priority slot (#6 of 12)",
-      "cumulative_points_since_add": 31.35,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 57.400000000000006,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        15
+        15,
+        16
       ]
     },
     {
@@ -4386,10 +4022,11 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 6.1,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 15.5,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        15
+        15,
+        16
       ]
     },
     {
@@ -4402,9 +4039,10 @@
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 1.5,
-      "weeks_tracked": 1,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        15
+        15,
+        16
       ]
     },
     {
@@ -4416,10 +4054,11 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 6,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 21.1,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 25.8,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        15
+        15,
+        16
       ]
     },
     {
@@ -4432,9 +4071,10 @@
       "waiver_priority_at_add": 11,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 1.9,
-      "weeks_tracked": 1,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        15
+        15,
+        16
       ]
     },
     {
@@ -4447,9 +4087,10 @@
       "waiver_priority_at_add": 11,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 0.0,
-      "weeks_tracked": 1,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        15
+        15,
+        16
       ]
     },
     {
@@ -4461,10 +4102,11 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 11,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 5.3,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 8.9,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        15
+        15,
+        16
       ]
     },
     {
@@ -4476,10 +4118,11 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 11,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
-      "cumulative_points_since_add": 8.0,
-      "weeks_tracked": 1,
+      "cumulative_points_since_add": 20.0,
+      "weeks_tracked": 2,
       "weeks_counted": [
-        15
+        15,
+        16
       ]
     },
     {
@@ -4491,10 +4134,146 @@
       "used_waiver_priority": false,
       "waiver_priority_at_add": 10,
       "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "cumulative_points_since_add": 14.9,
+      "weeks_tracked": 2,
+      "weeks_counted": [
+        15,
+        16
+      ]
+    },
+    {
+      "week_added": 16,
+      "roster_id": 9,
+      "team_name": "mikelanta",
+      "player_added": "Brian Robinson",
+      "player_added_id": "8154",
+      "used_waiver_priority": true,
+      "waiver_priority_at_add": 10,
+      "priority_cost_description": "was already near the back of the priority order (#10 of 12) \u2014 burning it cost next to nothing",
+      "cumulative_points_since_add": 4.2,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        16
+      ]
+    },
+    {
+      "week_added": 16,
+      "roster_id": 9,
+      "team_name": "mikelanta",
+      "player_added": "Tyrone Tracy",
+      "player_added_id": "11655",
+      "used_waiver_priority": true,
+      "waiver_priority_at_add": 10,
+      "priority_cost_description": "was already near the back of the priority order (#10 of 12) \u2014 burning it cost next to nothing",
+      "cumulative_points_since_add": 5.8,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        16
+      ]
+    },
+    {
+      "week_added": 16,
+      "roster_id": 9,
+      "team_name": "mikelanta",
+      "player_added": "Harrison Wallace",
+      "player_added_id": "13670",
+      "used_waiver_priority": true,
+      "waiver_priority_at_add": 10,
+      "priority_cost_description": "was already near the back of the priority order (#10 of 12) \u2014 burning it cost next to nothing",
+      "cumulative_points_since_add": 7.0,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        16
+      ]
+    },
+    {
+      "week_added": 16,
+      "roster_id": 2,
+      "team_name": "Joe Mama Angie Daddy",
+      "player_added": "Sione Vaki",
+      "player_added_id": "11729",
+      "used_waiver_priority": true,
+      "waiver_priority_at_add": 11,
+      "priority_cost_description": "was already near the back of the priority order (#11 of 12) \u2014 burning it cost next to nothing",
+      "cumulative_points_since_add": 4.2,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        16
+      ]
+    },
+    {
+      "week_added": 16,
+      "roster_id": 9,
+      "team_name": "mikelanta",
+      "player_added": "Audric Estime",
+      "player_added_id": "11579",
+      "used_waiver_priority": false,
+      "waiver_priority_at_add": 10,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "cumulative_points_since_add": 0.0,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        16
+      ]
+    },
+    {
+      "week_added": 16,
+      "roster_id": 12,
+      "team_name": "Screaming Eagles",
+      "player_added": "New Orleans Saints",
+      "player_added_id": "NO",
+      "used_waiver_priority": false,
+      "waiver_priority_at_add": 4,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
       "cumulative_points_since_add": 15.0,
       "weeks_tracked": 1,
       "weeks_counted": [
-        15
+        16
+      ]
+    },
+    {
+      "week_added": 16,
+      "roster_id": 9,
+      "team_name": "mikelanta",
+      "player_added": "Tank Bigsby",
+      "player_added_id": "9225",
+      "used_waiver_priority": false,
+      "waiver_priority_at_add": 10,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "cumulative_points_since_add": 13.7,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        16
+      ]
+    },
+    {
+      "week_added": 16,
+      "roster_id": 2,
+      "team_name": "Joe Mama Angie Daddy",
+      "player_added": "Elic Ayomanor",
+      "player_added_id": "12499",
+      "used_waiver_priority": false,
+      "waiver_priority_at_add": 11,
+      "priority_cost_description": "no priority spent \u2014 an uncontested free-agent pickup, nobody else wanted him",
+      "cumulative_points_since_add": 5.7,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        16
+      ]
+    },
+    {
+      "week_added": 16,
+      "roster_id": 2,
+      "team_name": "Joe Mama Angie Daddy",
+      "player_added": "Audric Estime",
+      "player_added_id": "11579",
+      "used_waiver_priority": true,
+      "waiver_priority_at_add": 11,
+      "priority_cost_description": "was already near the back of the priority order (#11 of 12) \u2014 burning it cost next to nothing",
+      "cumulative_points_since_add": 0.0,
+      "weeks_tracked": 1,
+      "weeks_counted": [
+        16
       ]
     }
   ]
